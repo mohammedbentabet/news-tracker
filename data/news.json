@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-20T06:15:36.699209+00:00",
+  "updated_at": "2026-12-20T12:32:23.812408+00:00",
   "source_status": {
     "bbc-world": {
       "name": "BBC News",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:42.532241+00:00"
+      "last_success": "2026-12-20T11:01:02.016395+00:00"
     },
     "bbc-business": {
       "name": "BBC Business",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:42.595427+00:00"
+      "last_success": "2026-12-20T11:01:02.168394+00:00"
     },
     "bbc-sport": {
       "name": "BBC Sport",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:42.759472+00:00"
+      "last_success": "2026-12-20T11:01:02.468696+00:00"
     },
     "guardian-world": {
       "name": "The Guardian – World",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:42.840922+00:00"
+      "last_success": "2026-12-20T11:01:02.649421+00:00"
     },
     "guardian-business": {
       "name": "The Guardian – Business",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:42.890800+00:00"
+      "last_success": "2026-12-20T11:01:02.746337+00:00"
     },
     "guardian-society": {
       "name": "The Guardian – Society",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:42.933266+00:00"
+      "last_success": "2026-12-20T11:01:02.837085+00:00"
     },
     "guardian-investigations": {
       "name": "The Guardian – Investigations",
@@ -47,55 +47,55 @@
       "name": "Al Jazeera",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:43.160302+00:00"
+      "last_success": "2026-12-20T11:01:03.273927+00:00"
     },
     "france24": {
       "name": "France 24",
-      "status": "ok",
-      "error": null,
-      "last_success": "2026-12-20T05:27:43.231353+00:00"
+      "status": "error",
+      "error": "<unknown>:10:2: mismatched tag",
+      "last_success": "using cached data"
     },
     "dw-all": {
       "name": "Deutsche Welle",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:43.526057+00:00"
+      "last_success": "2026-12-20T11:01:04.108763+00:00"
     },
     "rfi-fr": {
       "name": "RFI",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:43.693810+00:00"
+      "last_success": "2026-12-20T11:01:04.336143+00:00"
     },
     "lemonde-une": {
       "name": "Le Monde",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:43.857768+00:00"
+      "last_success": "2026-12-20T11:01:04.455695+00:00"
     },
     "lemonde-decodeurs": {
       "name": "Le Monde – Les Décodeurs",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:43.900221+00:00"
+      "last_success": "2026-12-20T11:01:04.542704+00:00"
     },
     "liberation": {
       "name": "Libération",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:44.172184+00:00"
+      "last_success": "2026-12-20T11:01:04.847833+00:00"
     },
     "mediapart": {
       "name": "Mediapart",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:45.025925+00:00"
+      "last_success": "2026-12-20T11:01:04.962669+00:00"
     },
     "middleeasteye": {
       "name": "Middle East Eye",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:45.200501+00:00"
+      "last_success": "2026-12-20T11:01:05.148149+00:00"
     },
     "arabnews": {
       "name": "Arab News",
@@ -107,7 +107,7 @@
       "name": "The Conversation",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:45.538081+00:00"
+      "last_success": "2026-12-20T11:01:05.779992+00:00"
     },
     "globalwitness": {
       "name": "Global Witness",
@@ -119,25 +119,25 @@
       "name": "Amnesty International",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:46.641001+00:00"
+      "last_success": "2026-12-20T11:01:07.511418+00:00"
     },
     "hrw": {
       "name": "Human Rights Watch",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:46.758109+00:00"
+      "last_success": "2026-12-20T11:01:07.682151+00:00"
     },
     "propublica": {
       "name": "ProPublica",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:47.011574+00:00"
+      "last_success": "2026-12-20T11:01:08.105639+00:00"
     },
     "bellingcat": {
       "name": "Bellingcat",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:47.190583+00:00"
+      "last_success": "2026-12-20T11:01:08.320992+00:00"
     },
     "occrp": {
       "name": "OCCRP",
@@ -149,31 +149,31 @@
       "name": "The Intercept",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:47.504262+00:00"
+      "last_success": "2026-12-20T11:01:12.181008+00:00"
     },
     "politico": {
       "name": "Politico",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:47.651893+00:00"
+      "last_success": "2026-12-20T11:01:12.392078+00:00"
     },
     "foreignpolicy": {
       "name": "Foreign Policy",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:47.726364+00:00"
+      "last_success": "2026-12-20T11:01:12.517663+00:00"
     },
     "thediplomat": {
       "name": "The Diplomat",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:47.845928+00:00"
+      "last_success": "2026-12-20T11:01:12.664271+00:00"
     },
     "scmp": {
       "name": "South China Morning Post",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T05:27:48.405296+00:00"
+      "last_success": "2026-12-20T11:01:13.520929+00:00"
     },
     "nikkei-asia": {
       "name": "Nikkei Asia",
@@ -203,7 +203,7 @@
       "name": "ABC News Australia",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T06:15:34.939627+00:00"
+      "last_success": "2026-12-20T12:32:21.445004+00:00"
     },
     "globe-mail-business": {
       "name": "Globe and Mail – Report on Business",
@@ -215,7 +215,7 @@
       "name": "CNBC",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T06:15:35.256710+00:00"
+      "last_success": "2026-12-20T12:32:21.890399+00:00"
     },
     "economic-times": {
       "name": "The Economic Times",
@@ -227,29 +227,1193 @@
       "name": "ESPN",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T06:15:35.892336+00:00"
+      "last_success": "2026-12-20T12:32:22.788589+00:00"
     },
     "sky-sports": {
       "name": "Sky Sports",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T06:15:36.051580+00:00"
+      "last_success": "2026-12-20T12:32:22.993305+00:00"
     },
     "ft-headlines": {
       "name": "Financial Times (headlines only – paywalled)",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T06:15:36.286344+00:00"
+      "last_success": "2026-12-20T12:32:23.274819+00:00"
     },
     "reuters-via-gnews": {
       "name": "Reuters (via Google News – no native RSS)",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-20T06:15:36.699078+00:00"
+      "last_success": "2026-12-20T12:32:23.812238+00:00"
     }
   },
   "article_count": 297,
   "articles": [
+    {
+      "title": "New Berkshire buys push its Delta stake above 10%",
+      "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+      "source": "CNBC",
+      "source_id": "cnbc-world",
+      "category": "finance",
+      "region": "US",
+      "lang": "EN",
+      "published": "2026-12-20T12:30:21+00:00",
+      "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
+      "headline_only": false
+    },
+    {
+      "title": "Defence bill fails to pass US Senate, despite last-minute Republican push",
+      "link": "https://www.abc.net.au/news/2026-12-20/trillion-dollar-defence-bill-fails-us-senate/107522076",
+      "source": "ABC News Australia",
+      "source_id": "abc-au",
+      "category": "society",
+      "region": "Australia",
+      "lang": "EN",
+      "published": "2026-12-20T12:24:17+00:00",
+      "summary": "An estimated $US1 trillion ($1.55 trillion) defence bill, which authorises the procurement of an array of military hardware, has failed to pass the US Senate.",
+      "headline_only": false
+    },
+    {
+      "title": "French prosecutors say €220 million estimate for Credit Mutuel Arkea cyber heist not final - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOElxZmdlNEtPWDU2VGZUNEh4Zl9oT3N0T1Rqel93eUxFb3JlWF9nQjhvcEVfRjctM2dWT004WC05bm5jX2I1OW5JT0o0V2JVN2xDbWVDTjNzX0ZmeXNhSW9RVWJBSmdZSU5CckQ0U2pXbzUydzZyeXpvaHpLSllJOEdrLWpxMmZZQXBwMmpRbWxXTjZmUVh2ZFN2bERzR0FveENEQ0dwWUxUWGFYQm9xRGZrMzVxbnlDTjFjQ1c3U2ZHdVhZRGpEcG5uaw?oc=5",
+      "source": "Reuters (via Google News – no native RSS)",
+      "source_id": "reuters-via-gnews",
+      "category": "politics",
+      "region": "Global",
+      "lang": "EN",
+      "published": "2026-12-20T12:05:08+00:00",
+      "summary": "French prosecutors say €220 million estimate for Credit Mutuel Arkea cyber heist not final &nbsp;&nbsp; Reuters",
+      "headline_only": true
+    },
+    {
+      "title": "The economics of Manchester United’s decline",
+      "link": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1",
+      "source": "Financial Times (headlines only – paywalled)",
+      "source_id": "ft-headlines",
+      "category": "finance",
+      "region": "UK/Europe",
+      "lang": "EN",
+      "published": "2026-12-20T12:00:01+00:00",
+      "summary": "The fall of a footballing giant reveals the costs of a broken production function",
+      "headline_only": true
+    },
+    {
+      "title": "World Darts Championship LIVE! Cullen vs Williams headlines Sunday afternoon",
+      "link": "https://www.skysports.com/darts/live-blog/12040/13625576/world-darts-championship-beau-greaves-luke-littler-and-ricky-evans-all-in-second-round-action-at-alexandra-palace",
+      "source": "Sky Sports",
+      "source_id": "sky-sports",
+      "category": "sports",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-12-20T12:00:00+00:00",
+      "summary": "",
+      "headline_only": false
+    },
+    {
+      "title": "Who wins the King George? Christmas racing tips from Weekend Winners",
+      "link": "https://www.skysports.com/racing/news/12040/13625244/king-george-tips-weekend-winners-team-make-their-picks-for-boxing-day-feature-at-kempton",
+      "source": "Sky Sports",
+      "source_id": "sky-sports",
+      "category": "sports",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-12-20T12:00:00+00:00",
+      "summary": "For many, the King George at Kempton is as much part of Christmas tradition as the roast turkey on the table and this year&#8217;s edition looks a feast.",
+      "headline_only": false
+    },
+    {
+      "title": "WSL: Man City lead Everton LIVE!",
+      "link": "https://www.skysports.com/football/manchester-city-women-vs-everton-women/live/575843",
+      "source": "Sky Sports",
+      "source_id": "sky-sports",
+      "category": "sports",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-12-20T11:30:00+00:00",
+      "summary": "",
+      "headline_only": false
+    },
+    {
+      "title": "Bucks hit by huge $15m fine for salary cap breach",
+      "link": "https://www.skysports.com/nba/news/12040/13626027/milwaukee-bucks-fined-15m-and-general-manager-suspended-for-nba-salary-cap-rules-breach-over-gary-trent-jr-deal",
+      "source": "Sky Sports",
+      "source_id": "sky-sports",
+      "category": "sports",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-12-20T11:18:00+00:00",
+      "summary": "The Milwaukee Bucks were fined $15m (&#163;11.75m) and will forfeit two first-round draft picks for breaching salary cap circumvention rules over the signing of Gary Trent Jr last summer.",
+      "headline_only": false
+    },
+    {
+      "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+      "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+      "source": "Financial Times (headlines only – paywalled)",
+      "source_id": "ft-headlines",
+      "category": "finance",
+      "region": "UK/Europe",
+      "lang": "EN",
+      "published": "2026-12-20T11:00:01+00:00",
+      "summary": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+      "headline_only": true
+    },
+    {
+      "title": "74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He's Being Denied Medical Care",
+      "link": "https://theintercept.com/2026/12/20/texas-prison-xinachtli-solitary-confinement-health/",
+      "source": "The Intercept",
+      "source_id": "intercept",
+      "category": "osint",
+      "region": "US",
+      "lang": "EN",
+      "published": "2026-12-20T11:00:00+00:00",
+      "summary": "Xinachtli, who exposed rights violations 50 years ago, is in failing health. I know because I'm incarcerated at the same prison. The post 74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He&#8217;s Being Denied Medical Care appeared first on The Intercept .",
+      "headline_only": false
+    },
+    {
+      "title": "États-Unis: J.D. Vance interrompu et hué lors d'un meeting de Turning Point USA en Arizona",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-j-d-vance-interrompu-et-hu%C3%A9-lors-d-un-meeting-de-turning-point-usa-en-arizona",
+      "source": "RFI",
+      "source_id": "rfi-fr",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T10:49:31+00:00",
+      "summary": "Le vice-président américain J.D. Vance a été interrompu et hué samedi lors d'un discours à Phoenix dans l'Arizona, alors qu'il exposait sa vision politique pour le Parti républicain, qui peine à se remettre de sa défaite aux élections de mi-mandat en novembre.",
+      "headline_only": false
+    },
+    {
+      "title": "Families wait for worst as India mine rescue enters final push",
+      "link": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
+      "source": "South China Morning Post",
+      "source_id": "scmp",
+      "category": "economics",
+      "region": "Hong Kong/Asia",
+      "lang": "EN",
+      "published": "2026-12-20T10:46:05+00:00",
+      "summary": "Indian authorities urged families of miners missing after an explosion at an eastern Indian coal mine to prepare for the worst on Sunday, as army divers joined the final push to recover bodies a week after the disaster that has killed 50 people. Rescuers are searching for about…",
+      "headline_only": false
+    },
+    {
+      "title": "«L’esprit critique» théâtre: pouvoirs de la fiction et de l’imagination",
+      "link": "https://www.mediapart.fr/journal/culture-et-idees/201226/l-esprit-critique-theatre-pouvoirs-de-la-fiction-et-de-l-imagination",
+      "source": "Mediapart",
+      "source_id": "mediapart",
+      "category": "osint",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T10:45:52+00:00",
+      "summary": "Au sommaire du podcast culturel de «Mediapart»: «Capra (une chèvre)», de Jeanne Candel; «La Fête», d’Anne-Cécile Vandalem et Joëlle Sambi, inspirée de la mort d’un étudiant lors d’un bizutage en Belgique; et «Food Court», de la troupe australienne Back to Back Theatre.",
+      "headline_only": false
+    },
+    {
+      "title": "Svetislav Basara et la confrérie des cyclistes",
+      "link": "https://www.mediapart.fr/journal/culture-et-idees/201226/svetislav-basara-et-la-confrerie-des-cyclistes",
+      "source": "Mediapart",
+      "source_id": "mediapart",
+      "category": "osint",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T10:45:39+00:00",
+      "summary": "Avec «La Conspiration des cyclistes», l’écrivain serbe Svetislav Basara raconte l’histoire d’une société secrète qui n’a jamais existé et qui aurait pourtant tout fait. Les Cyclistes évangéliques de la Rose-Croix prétendent tirer les ficelles de l’histoire en manipulant les…",
+      "headline_only": false
+    },
+    {
+      "title": "Cy Lecerf Maulpoix: «La merde est l’arme des humiliés»",
+      "link": "https://www.mediapart.fr/journal/culture-et-idees/201226/cy-lecerf-maulpoix-la-merde-est-l-arme-des-humilies",
+      "source": "Mediapart",
+      "source_id": "mediapart",
+      "category": "osint",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T10:45:30+00:00",
+      "summary": "À l’heure des slogans appelant à faire «caca sur Bardella», le chercheur Cy Lecerf Maulpoix publie «Fécal. Chronique d’un reste de terre», un texte troublant entre essai et poésie qui propose de «rendre à la merde sa force insurrectionnelle».",
+      "headline_only": false
+    },
+    {
+      "title": "‘I no longer feel safe’: tighter security urged after unauthorised ATM withdrawals",
+      "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378758/i-no-longer-feel-safe-tighter-security-urged-after-unauthorised-atm-withdrawals",
+      "source": "South China Morning Post",
+      "source_id": "scmp",
+      "category": "economics",
+      "region": "Hong Kong/Asia",
+      "lang": "EN",
+      "published": "2026-12-20T10:44:50+00:00",
+      "summary": "Alex* has left his overseas ATM withdrawal setting switched on since 2016 to make travelling easier. But a recent shock has served as a wake-up call. Earlier this month, he found that his HSBC account had recorded two unauthorised withdrawal attempts in Britain, totalling…",
+      "headline_only": false
+    },
+    {
+      "title": "Air India files police complaint against staff over theft of safety-critical plane parts - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaUR6bVItMEJWT3VCcExBcS1mclZUdHZhR2ZZNXhfWjVSLUlVSnNWXy1oY3hzVU9TWnUxVlNEY25YdkdYdF9aSDE1QVE2OENvOXF4NEs1Rmt3V2hMWGNCUTlKWjJhZkFMWENYSXlrQVJ4eXRpZVlfVUQ2S2ZSUjdtZHFubUhxR2YwRVB3Qzd3QnNfRUxRMGtyNUhUTkZFbElOTTJSQnFPNWhBMHJVZFRvZTZNemYyYTRhY3hzcXRFa3E5Q1hPR3c?oc=5",
+      "source": "Reuters (via Google News – no native RSS)",
+      "source_id": "reuters-via-gnews",
+      "category": "politics",
+      "region": "Global",
+      "lang": "EN",
+      "published": "2026-12-20T10:44:08+00:00",
+      "summary": "Air India files police complaint against staff over theft of safety-critical plane parts &nbsp;&nbsp; Reuters",
+      "headline_only": true
+    },
+    {
+      "title": "Thaïlande : plus de 120 personnes originaires du Bangladesh et de Birmanie découvertes sur une île ; une enquête pour traite d’êtres humains ouverte",
+      "link": "https://www.lemonde.fr/international/article/2026/12/20/thailande-plus-de-120-personnes-originaires-du-bangladesh-et-de-birmanie-decouvertes-sur-une-ile-une-enquete-pour-traite-d-etres-humains-ouverte_6823733_3210.html",
+      "source": "Le Monde",
+      "source_id": "lemonde-une",
+      "category": "economics",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T10:43:50+00:00",
+      "summary": "Le groupe de migrants a été pris en charge par les autorités et fait l’objet d’examens médicaux et d’entretiens visant à déterminer si ses membres ont été victimes de traite d’êtres humains, a fait savoir la police des frontières.",
+      "headline_only": false
+    },
+    {
+      "title": "Hundreds arrested as France cracks down on cost-of-living protests",
+      "link": "https://www.abc.net.au/news/2026-12-20/france-police-arrests-cost-of-living-anti-government-protests/107522040",
+      "source": "ABC News Australia",
+      "source_id": "abc-au",
+      "category": "society",
+      "region": "Australia",
+      "lang": "EN",
+      "published": "2026-12-20T10:43:35+00:00",
+      "summary": "French police arrest hundreds of protesters and use tear gas to contain crowds demonstrating against the high cost of living.",
+      "headline_only": false
+    },
+    {
+      "title": "Les 8 livres photos de 2026 préférés de «Libération» : Luce Lebart, Mike Mandel, Aurélie Joly…",
+      "link": "https://www.liberation.fr/culture/photographie/les-8-livres-photos-de-2026-preferes-de-liberation-luce-lebart-mike-mandel-aurelie-joly-20261220_RQM5SRT7SBASTIRQE6VTJKFC6E/",
+      "source": "Libération",
+      "source_id": "liberation",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T10:43:00+00:00",
+      "summary": "Des singes en hiver, des selfies avant l’heure ou encore des tout petits objets… Face à une offre pléthorique de livres photo, «Libé» a choisi ses incontournables de l’année.",
+      "headline_only": false
+    },
+    {
+      "title": "Pakistan and India summon diplomats over border incident",
+      "link": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+      "source": "Al Jazeera",
+      "source_id": "aljazeera-all",
+      "category": "politics",
+      "region": "Global/MENA",
+      "lang": "EN",
+      "published": "2026-12-20T10:38:22+00:00",
+      "summary": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
+      "headline_only": false
+    },
+    {
+      "title": "Israeli government approves framework for establishing ultra-Orthodox army exemption",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-government-approves-framework-establishing-ultra-orthodox-army",
+      "source": "Middle East Eye",
+      "source_id": "middleeasteye",
+      "category": "osint",
+      "region": "MENA",
+      "lang": "EN",
+      "published": "2026-12-20T10:37:37+00:00",
+      "summary": "Israeli government approves framework for establishing ultra-Orthodox army exemption Prime Minister Gadi Eisenkot’s cabinet has unanimously approved a resolution for a framework to grant military draft exemptions to ultra-Orthodox yeshiva students. He announced the…",
+      "headline_only": false
+    },
+    {
+      "title": "JD Vance booed and heckled at conservative conference in Arizona",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+      "source": "Al Jazeera",
+      "source_id": "aljazeera-all",
+      "category": "politics",
+      "region": "Global/MENA",
+      "lang": "EN",
+      "published": "2026-12-20T10:34:46+00:00",
+      "summary": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.",
+      "headline_only": false
+    },
+    {
+      "title": "Rugby : touché aux cervicales lors d’un match contre le Stade toulousain, le Parisien Tanginoa Halaifonua «directement» envoyé en chirurgie",
+      "link": "https://www.liberation.fr/sports/rugby/rugby-touche-aux-cervicales-lors-dun-match-contre-le-stade-toulousain-le-parisien-tanginoa-halaifonua-directement-envoye-en-chirurgie-20261220_7XFT3KZC5BBXNAUVJCE6GCJ25M/",
+      "source": "Libération",
+      "source_id": "liberation",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T10:25:26+00:00",
+      "summary": "Le joueur de 30 ans est sorti sur civière à la 72e minute samedi 19 décembre, après un impressionnant choc avec Joël Merkler. Interrogé après la victoire du Stade français, le coach Morgan Parra n’a pas donné plus de détails sur son état de santé.",
+      "headline_only": false
+    },
+    {
+      "title": "Murray hails 'amazing' Wawrinka after farewell match",
+      "link": "https://www.skysports.com/tennis/news/12040/13626016/stan-wawrinka-andy-murray-pays-tribute-to-former-tennis-rivals-amazing-career-after-farewell-match-also-featuring-roger-federer",
+      "source": "Sky Sports",
+      "source_id": "sky-sports",
+      "category": "sports",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-12-20T10:21:00+00:00",
+      "summary": "Andy Murray said Stan Wawrinka's \"amazing\" career should leave the three-time Grand Slam champion with \"no regrets\", after the Swiss player bid farewell to tennis in a star-studded exhibition doubles match in Geneva.",
+      "headline_only": false
+    },
+    {
+      "title": "Hong Kong plans stricter safety rules for workers after 24 industrial deaths",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3378756/hong-kong-plans-stricter-safety-rules-workers-after-24-industrial-deaths",
+      "source": "South China Morning Post",
+      "source_id": "scmp",
+      "category": "economics",
+      "region": "Hong Kong/Asia",
+      "lang": "EN",
+      "published": "2026-12-20T10:18:54+00:00",
+      "summary": "Hong Kong will tighten licence renewal rules for workers in high-risk roles, after recording 24 fatal industrial incidents so far this year, the labour commissioner has said. Commissioner for Labour Sam Hui Chark-shum said on Sunday that overall occupational safety had improved…",
+      "headline_only": false
+    },
+    {
+      "title": "India and Pakistan summon diplomats over border gunfire incident - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5",
+      "source": "Reuters (via Google News – no native RSS)",
+      "source_id": "reuters-via-gnews",
+      "category": "politics",
+      "region": "Global",
+      "lang": "EN",
+      "published": "2026-12-20T10:17:48+00:00",
+      "summary": "India and Pakistan summon diplomats over border gunfire incident &nbsp;&nbsp; Reuters",
+      "headline_only": true
+    },
+    {
+      "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
+      "link": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-xml-mrss",
+      "source": "Deutsche Welle",
+      "source_id": "dw-all",
+      "category": "politics",
+      "region": "Germany/Global",
+      "lang": "EN",
+      "published": "2026-12-20T10:16:00+00:00",
+      "summary": "This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: ten years ago in Berlin and two years ago in Magdeburg. DW has more.",
+      "headline_only": false
+    },
+    {
+      "title": "EN DIRECT - Au Liban, le Hezbollah appelle ses partisans à manifester dans tout le pays",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays",
+      "source": "RFI",
+      "source_id": "rfi-fr",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T10:12:37+00:00",
+      "summary": "Le Hezbollah maintient la pression au Liban, vingt jours après le début d'un mouvement de contestation contre une décision du gouvernement de déférer devant la Cour de justice une saisie d'explosifs destinés au mouvement pro-iranien. Ce dimanche 20 décembre, les leaders de la…",
+      "headline_only": false
+    },
+    {
+      "title": "Iran's parliament approves Hamid Bovard as oil minister",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-parliament-approves-hamid-bovard-oil-minister",
+      "source": "Middle East Eye",
+      "source_id": "middleeasteye",
+      "category": "osint",
+      "region": "MENA",
+      "lang": "EN",
+      "published": "2026-12-20T10:08:48+00:00",
+      "summary": "Iran's parliament approves Hamid Bovard as oil minister Iran's parliament approved Hamid Bovard on Sunday as the country's new oil minister, state media reported, after he had served as acting oil minister since the resignation of his predecessor in October. Before being…",
+      "headline_only": false
+    },
+    {
+      "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
+      "link": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "source_id": "aljazeera-all",
+      "category": "politics",
+      "region": "Global/MENA",
+      "lang": "EN",
+      "published": "2026-12-20T10:05:09+00:00",
+      "summary": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.",
+      "headline_only": false
+    },
+    {
+      "title": "EN DIRECT, guerre en Ukraine : la ville de Zaporijia « est soumise à des bombardements constants et brutaux de la part de la Russie », déplore Volodymyr Zelensky",
+      "link": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-la-ville-de-zaporijia-est-soumise-a-des-bombardements-constants-et-brutaux-de-la-part-de-la-russie-deplore-volodymyr-zelensky_6823647_3210.html",
+      "source": "Le Monde",
+      "source_id": "lemonde-une",
+      "category": "economics",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T10:02:11+00:00",
+      "summary": "Au total, au cours des dernières vingt-quatre heures, quatre personnes ont été tuées dans l’oblast et 65 ont été blessées, précise le président ukrainien sur Telegram. Plus tôt dans la matinée, les autorités russes ont confirmé une nouvelle attaque contre le pont de Kertch en…",
+      "headline_only": false
+    },
+    {
+      "title": "War and poverty put pregnant women’s lives at risk in Yemen",
+      "link": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+      "source": "Al Jazeera",
+      "source_id": "aljazeera-all",
+      "category": "politics",
+      "region": "Global/MENA",
+      "lang": "EN",
+      "published": "2026-12-20T10:01:03+00:00",
+      "summary": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
+      "headline_only": false
+    },
+    {
+      "title": "Korean dating show where strangers swap homes to get to know each other goes viral in China",
+      "link": "https://www.scmp.com/news/people-culture/trending-china/article/3378750/korean-dating-show-where-strangers-swap-homes-get-know-each-other-goes-viral-china",
+      "source": "South China Morning Post",
+      "source_id": "scmp",
+      "category": "economics",
+      "region": "Hong Kong/Asia",
+      "lang": "EN",
+      "published": "2026-12-20T10:00:11+00:00",
+      "summary": "A new South Korean dating show that upends traditional matchmaking has recently gone viral in China, highlighting how young people increasingly view everyday routines as a primary form of self-expression. Premiering in October, Home Exchange Romance pairs two strangers who do…",
+      "headline_only": false
+    },
+    {
+      "title": "France-Allemagne : la « finale rêvée » des Bleues à l’Euro, aux airs de nouveau « classique » du handball",
+      "link": "https://www.lemonde.fr/sport/article/2026/12/20/france-allemagne-la-finale-revee-des-bleues-a-l-euro-aux-airs-de-nouveau-classique-du-handball_6823730_3242.html",
+      "source": "Le Monde",
+      "source_id": "lemonde-une",
+      "category": "economics",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T10:00:09+00:00",
+      "summary": "L’équipe de France féminine de handball retrouve les Allemandes, dimanche à Katowice (Pologne), en finale de la compétition continentale. Leur quatrième affrontement en moins d’un mois face à une équipe invaincue dans la compétition.",
+      "headline_only": false
+    },
+    {
+      "title": "Why African traders are pushing back against Chinese discount retailers",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3378663/why-african-traders-are-pushing-back-against-chinese-discount-retailers",
+      "source": "South China Morning Post",
+      "source_id": "scmp",
+      "category": "economics",
+      "region": "Hong Kong/Asia",
+      "lang": "EN",
+      "published": "2026-12-20T10:00:09+00:00",
+      "summary": "Customers swarmed Chinese discount retailer Haoduobao when it opened in Nigeria’s northern city of Kano in August, drawn by a simple pitch: every item for 1,900 naira (about US$1.40). But Nigerian merchants who make their living selling Chinese goods were not so happy. Many of…",
+      "headline_only": false
+    },
+    {
+      "title": "‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt",
+      "link": "https://www.theguardian.com/travel/2026/dec/20/its-booming-coach-travel-to-step-into-its-own-this-christmas-as-rail-services-grind-to-a-halt",
+      "source": "The Guardian – Business",
+      "source_id": "guardian-business",
+      "category": "finance",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-12-20T10:00:03+00:00",
+      "summary": "‘Cinderella’ mode of transport attracting new operators and routes in Great Britain as travellers lured by cheapness, comfort and convenience Come Christmas, there is one mode of transport that sparkles – and it’s not the sleigh. As trains stop for engineering work across…",
+      "headline_only": false
+    },
+    {
+      "title": "US breaks 65-year streak, does not approve US$1 trillion defence budget",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget",
+      "source": "South China Morning Post",
+      "source_id": "scmp",
+      "category": "economics",
+      "region": "Hong Kong/Asia",
+      "lang": "EN",
+      "published": "2026-12-20T09:59:52+00:00",
+      "summary": "The United States Senate failed to advance an estimated US$1 trillion defence policy bill early on Sunday, ending for now what has been a 65-year record of Congress approving the annual package that sets pay rises for the troops and other military priorities. Despite a…",
+      "headline_only": false
+    },
+    {
+      "title": "Le groupe E. Leclerc victime d’une cyberattaque visant les données des clients de son programme de fidélité",
+      "link": "https://www.liberation.fr/economie/economie-numerique/le-groupe-e-leclerc-victime-dune-cyberattaque-visant-les-donnees-des-clients-de-son-programme-de-fidelite-20261220_2C2G2QXIEJGW5IWLC27B74IZ3M/",
+      "source": "Libération",
+      "source_id": "liberation",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T09:53:47+00:00",
+      "summary": "L’entreprise de grande distribution a annoncé dans un mail envoyé à ses clients avoir été piratée le vendredi 18 décembre. Elle affirme que l’incident est «maîtrisé» et que les informations bancaires ne sont pas concernées.",
+      "headline_only": false
+    },
+    {
+      "title": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
+      "link": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
+      "source": "Al Jazeera",
+      "source_id": "aljazeera-all",
+      "category": "politics",
+      "region": "Global/MENA",
+      "lang": "EN",
+      "published": "2026-12-20T09:38:58+00:00",
+      "summary": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
+      "headline_only": false
+    },
+    {
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "source_id": "bbc-world",
+      "category": "politics",
+      "region": "UK/Global",
+      "lang": "EN",
+      "published": "2026-12-20T09:37:08+00:00",
+      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "headline_only": false
+    },
+    {
+      "title": "Israël : Gadi Eisenkot appelle l’opposition à se montrer « responsable » après une mobilisation violente contre son gouvernement lancée par Benyamin Nétanyahou",
+      "link": "https://www.lemonde.fr/international/article/2026/12/20/israel-gadi-eisenkot-appelle-l-opposition-a-se-montrer-responsable-apres-une-mobilisation-violente-contre-son-gouvernement-lancee-par-benyamin-netanyahou_6823728_3210.html",
+      "source": "Le Monde",
+      "source_id": "lemonde-une",
+      "category": "economics",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T09:34:56+00:00",
+      "summary": "« Les mots ont un sens, et nous l’avons vu hier au nombre de blessés lors des manifestations », a déclaré le premier ministre. Selon la police israélienne, 45 ont été interpellées et 43 policiers blessés à Tel-Aviv samedi soir.",
+      "headline_only": false
+    },
+    {
+      "title": "Le Stade français assure un retour gagnant au Stade de France, à l’image des délocalisations rémunératrices prisées par les clubs du Top 14",
+      "link": "https://www.liberation.fr/sports/rugby/le-stade-francais-assure-un-retour-gagnant-a-limage-des-delocalisations-remuneratrices-prisees-par-les-clubs-du-top-14-20261220_2V7A3KXOHZFDLFVY3GZYC6LNUE/",
+      "source": "Libération",
+      "source_id": "liberation",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T09:32:22+00:00",
+      "summary": "Comme l’équipe parisienne, vainqueure samedi 19 décembre face à Toulouse, plusieurs clubs de rugby squattent ponctuellement des enceintes plus grandes, entre prestige, ferveur populaire et visées économiques.",
+      "headline_only": false
+    },
+    {
+      "title": "Après les midterms, les espoirs d’émigration vers les États-Unis ont été ravivés au Mexique",
+      "link": "https://www.mediapart.fr/journal/international/201226/apres-les-midterms-les-espoirs-d-emigration-vers-les-etats-unis-ont-ete-ravives-au-mexique",
+      "source": "Mediapart",
+      "source_id": "mediapart",
+      "category": "osint",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T09:30:58+00:00",
+      "summary": "Encouragées par des rumeurs à la suite de la déroute républicaine aux élections de mi-mandat états-uniennes, deux caravanes de personnes migrantes ont pris la route en novembre au Mexique. Les autorités du pays misent sur l’usure plutôt que sur la force pour les arrêter.",
+      "headline_only": false
+    },
+    {
+      "title": "Pourquoi «tout le monde» se teint les cheveux en bleu ?",
+      "link": "https://www.liberation.fr/lifestyle/mode/pourquoi-tout-le-monde-se-teint-les-cheveux-en-bleu-20261220_AVYNEU6QBNF2FFOD556HSST7AU/",
+      "source": "Libération",
+      "source_id": "liberation",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T09:29:00+00:00",
+      "summary": "Chaque dimanche, «Libé» scrute les looks de la rue pour comprendre d’où viennent les tendances du moment. Aujourd’hui, les cheveux couleur «petit pull marine» (ou «couleur fond de la piscine») qu’on voit apparaître comme un mirage depuis quelques mois.",
+      "headline_only": false
+    },
+    {
+      "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+      "link": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+      "source": "Al Jazeera",
+      "source_id": "aljazeera-all",
+      "category": "politics",
+      "region": "Global/MENA",
+      "lang": "EN",
+      "published": "2026-12-20T09:24:33+00:00",
+      "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
+      "headline_only": false
+    },
+    {
+      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "source_id": "bbc-world",
+      "category": "politics",
+      "region": "UK/Global",
+      "lang": "EN",
+      "published": "2026-12-20T09:24:29+00:00",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "headline_only": false
+    },
+    {
+      "title": "Belgian students protest police brutality and tuition fees",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
+      "source": "Al Jazeera",
+      "source_id": "aljazeera-all",
+      "category": "politics",
+      "region": "Global/MENA",
+      "lang": "EN",
+      "published": "2026-12-20T09:20:18+00:00",
+      "summary": "Belgian students protest police brutality and tuition fees",
+      "headline_only": false
+    },
+    {
+      "title": "Hong Kong taxi mounts planter in Admiralty; no injuries reported",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3378752/hong-kong-taxi-mounts-planter-admiralty-no-injuries-reported",
+      "source": "South China Morning Post",
+      "source_id": "scmp",
+      "category": "economics",
+      "region": "Hong Kong/Asia",
+      "lang": "EN",
+      "published": "2026-12-20T09:19:51+00:00",
+      "summary": "A 37-year-old driver has escaped injury after losing control of his taxi and mounting a planter in Hong Kong’s Admiralty. Police said on Sunday that the crash occurred at 1.49pm on Justice Drive as the taxi was travelling downhill. The driver, surnamed Chan, lost control while…",
+      "headline_only": false
+    },
+    {
+      "title": "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
+      "link": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
+      "source": "Al Jazeera",
+      "source_id": "aljazeera-all",
+      "category": "politics",
+      "region": "Global/MENA",
+      "lang": "EN",
+      "published": "2026-12-20T09:18:24+00:00",
+      "summary": "The Swiss pair teamed up to play Andy Murray and Gael Monfils to raise money for charity.",
+      "headline_only": false
+    },
+    {
+      "title": "US Senate blocks defense policy bill; approves FISA renewal - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
+      "source": "Reuters (via Google News – no native RSS)",
+      "source_id": "reuters-via-gnews",
+      "category": "politics",
+      "region": "Global",
+      "lang": "EN",
+      "published": "2026-12-20T09:17:17+00:00",
+      "summary": "US Senate blocks defense policy bill; approves FISA renewal &nbsp;&nbsp; Reuters",
+      "headline_only": true
+    },
+    {
+      "title": "Arabie saoudite: les Houthis ciblent un site gazier du port de Jeddah, au bord de la mer Rouge",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261220-arabie-saoudite-les-houthis-ciblent-un-site-gazier-du-port-de-jeddah-au-bord-de-la-mer-rouge",
+      "source": "RFI",
+      "source_id": "rfi-fr",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T09:15:08+00:00",
+      "summary": "La coalition dirigée par l'Arabie saoudite qui combat les Houthis au Yémen a annoncé dimanche 20 décembre que ces combattants pro-iraniens avaient frappé un site gazier de Jeddah, sur la mer Rouge, et promis d'y répondre.",
+      "headline_only": false
+    },
+    {
+      "title": "Starc, Carey limp off as Australia set record chase by New Zealand",
+      "link": "https://www.skysports.com/cricket/news/12040/13626004/mitchell-starc-alex-carey-suffer-injury-scares-for-australia-as-new-zealand-set-hosts-record-chase-in-bid-for-second-test-victory",
+      "source": "Sky Sports",
+      "source_id": "sky-sports",
+      "category": "sports",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-12-20T09:13:00+00:00",
+      "summary": "Mitchell Starc and Alex Carey limped off with injuries as Australia's woes deepened on the fourth day of the second Test against New Zealand, who set the hosts a record 351 chase for victory.",
+      "headline_only": false
+    },
+    {
+      "title": "Rhetoric vs reality: Israel’s new PR offensive",
+      "link": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
+      "source": "Al Jazeera",
+      "source_id": "aljazeera-all",
+      "category": "politics",
+      "region": "Global/MENA",
+      "lang": "EN",
+      "published": "2026-12-20T09:08:59+00:00",
+      "summary": "Israel’s new government tries to rehabilitate the state’s image as violence against Palestinians continues.",
+      "headline_only": false
+    },
+    {
+      "title": "New Zealand declare to set up thrilling finish v Australia",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "source_id": "bbc-sport",
+      "category": "sports",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-12-20T09:05:24+00:00",
+      "summary": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+      "headline_only": false
+    },
+    {
+      "title": "Cyberattack hits Australia’s Home Affairs Department",
+      "link": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+      "source": "Al Jazeera",
+      "source_id": "aljazeera-all",
+      "category": "politics",
+      "region": "Global/MENA",
+      "lang": "EN",
+      "published": "2026-12-20T09:04:55+00:00",
+      "summary": "Department says it is &quot;responding ​to a cyber incident affecting a limited number of non-core online services&quot;.",
+      "headline_only": false
+    },
+    {
+      "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
+      "link": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "source_id": "bbc-sport",
+      "category": "sports",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-12-20T09:03:42+00:00",
+      "summary": "After completing her comeback from a career-threatening injury to win major medals this year, Jazmin Sawyers is targeting the Olympic podium at LA 2028.",
+      "headline_only": false
+    },
+    {
+      "title": "Est-ce bien raisonnable de… rentrer son pantalon dans ses bottes ?",
+      "link": "https://www.lemonde.fr/m-styles/article/2026/12/20/est-ce-bien-raisonnable-de-rentrer-son-pantalon-dans-ses-bottes_6823725_4497319.html",
+      "source": "Le Monde",
+      "source_id": "lemonde-une",
+      "category": "economics",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T09:00:11+00:00",
+      "summary": "Dans la mode comme dans la vie, il convient de connaître les limites à ne pas franchir. Ou alors en connaissance de cause.",
+      "headline_only": false
+    },
+    {
+      "title": "Bears at Bills | Week Fifteen NFL highlights",
+      "link": "https://www.skysports.com/watch/video/13626003/chicago-bears-at-buffalo-bills-week-fifteen-nfl-highlights",
+      "source": "Sky Sports",
+      "source_id": "sky-sports",
+      "category": "sports",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-12-20T08:53:00+00:00",
+      "summary": "Highlights of the Chicago Bears against the Buffalo Bills from Week 15 of the NFL season.",
+      "headline_only": false
+    },
+    {
+      "title": "Black Caps deservedly in the box seat against injury-ravaged Australia",
+      "link": "https://www.abc.net.au/news/2026-12-20/australia-new-zealand-second-test-day-four-analysis/107521882",
+      "source": "ABC News Australia",
+      "source_id": "abc-au",
+      "category": "society",
+      "region": "Australia",
+      "lang": "EN",
+      "published": "2026-12-20T08:52:30+00:00",
+      "summary": "As the injuries piled up Australia showed plenty of fight during a day in the Adelaide dirt, but New Zealand is fully deserving of its place in the ascendancy.",
+      "headline_only": false
+    },
+    {
+      "title": "Vente de SFR : un pas de plus vers l’acquisition de l’opérateur par ses rivaux Bouygues, Free et Orange",
+      "link": "https://www.liberation.fr/economie/social/vente-de-sfr-un-pas-de-plus-vers-lacquisition-de-loperateur-par-ses-rivaux-bouygues-free-et-orange-20261220_XZVLJ4QWCZHKHHVBYQ73F2LVZY/",
+      "source": "Libération",
+      "source_id": "liberation",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T08:46:41+00:00",
+      "summary": "Après de longues discussions, Bouygues Telecom, Iliad (Free) et Orange ont signé avec Altice France, maison mère de SFR, en vue de la cession pour 20,35 milliards d’euros de cet opérateur, toujours soumise à l’aval de l’Autorité de la concurrence.",
+      "headline_only": false
+    },
+    {
+      "title": "En Irak, l'éventuelle fermeture des postes-frontières avec l'Irak inquiète les voyageurs",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261220-en-irak-l-%C3%A9ventuelle-fermeture-des-postes-fronti%C3%A8res-avec-l-irak-inqui%C3%A8te-les-voyageurs",
+      "source": "RFI",
+      "source_id": "rfi-fr",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T08:44:07+00:00",
+      "summary": "Pour réduire l’influence de Téhéran en Irak, Washington espère une restriction des échanges commerciaux entre les deux voisins ainsi que la fermeture des postes-frontières. Des points de passage parfois vitaux pour les populations locales, qui permettent de maintenir les liens…",
+      "headline_only": false
+    },
+    {
+      "title": "Dozens injured in Israel as anti-government protests turn violent",
+      "link": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
+      "source": "Financial Times (headlines only – paywalled)",
+      "source_id": "ft-headlines",
+      "category": "finance",
+      "region": "UK/Europe",
+      "lang": "EN",
+      "published": "2026-12-20T08:41:59+00:00",
+      "summary": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires",
+      "headline_only": true
+    },
+    {
+      "title": "Quick hits: Unknown faces in the field as Aussies drop like flies",
+      "link": "https://www.abc.net.au/news/2026-12-20/quick-hits-australia-new-zealand-day-four-carey-starc-injuries/107521162",
+      "source": "ABC News Australia",
+      "source_id": "abc-au",
+      "category": "society",
+      "region": "Australia",
+      "lang": "EN",
+      "published": "2026-12-20T08:32:00+00:00",
+      "summary": "Australia endures an almost unbelievable day of injuries as two local rookies are given some time in the Adelaide sun. Here are the quick hits from day four of the second Test.",
+      "headline_only": false
+    },
+    {
+      "title": "How many more data breaches before companies in Hong Kong act?",
+      "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378500/how-many-more-data-breaches-companies-hong-kong-act",
+      "source": "South China Morning Post",
+      "source_id": "scmp",
+      "category": "economics",
+      "region": "Hong Kong/Asia",
+      "lang": "EN",
+      "published": "2026-12-20T08:30:07+00:00",
+      "summary": "A Hong Kong business owner recently told us what happened when ransomware attackers broke into his company and stole confidential client records. The word he used was not “anger”. It was “shame”. He had not reported the breach to the authorities or spoken publicly. As far as…",
+      "headline_only": false
+    },
+    {
+      "title": "Witi Ihimaera : «Mon travail n’est pas de prendre Shakespeare comme canon»",
+      "link": "https://www.liberation.fr/culture/livres/witi-ihimaera-mon-travail-nest-pas-de-prendre-shakespeare-comme-canon-20261220_E2TD3BLIOFATDFMA6CL6LUK2EY/",
+      "source": "Libération",
+      "source_id": "liberation",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T08:30:00+00:00",
+      "summary": "Le romancier maori, auteur du «Pacte des baleines», défend l’émancipation littéraire des peuples autochtones et la réappropriation de leurs langues et de leurs mythes fondateurs.",
+      "headline_only": false
+    },
+    {
+      "title": "Boy, 4, critical after consuming hazardous substance in Sydney's south",
+      "link": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+      "source": "ABC News Australia",
+      "source_id": "abc-au",
+      "category": "society",
+      "region": "Australia",
+      "lang": "EN",
+      "published": "2026-12-20T08:20:23+00:00",
+      "summary": "Police and paramedics were called to a home in Miranda, in Sydney's south, this afternoon due to concerns for the child's welfare.",
+      "headline_only": false
+    },
+    {
+      "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+      "source": "Reuters (via Google News – no native RSS)",
+      "source_id": "reuters-via-gnews",
+      "category": "politics",
+      "region": "Global",
+      "lang": "EN",
+      "published": "2026-12-20T08:14:52+00:00",
+      "summary": "Saudi-led coalition says Houthi drone struck gas company in Jeddah &nbsp;&nbsp; Reuters",
+      "headline_only": true
+    },
+    {
+      "title": "Austrian aid group supports Romania's poorest children",
+      "link": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-xml-mrss",
+      "source": "Deutsche Welle",
+      "source_id": "dw-all",
+      "category": "politics",
+      "region": "Germany/Global",
+      "lang": "EN",
+      "published": "2026-12-20T08:07:00+00:00",
+      "summary": "Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.",
+      "headline_only": false
+    },
+    {
+      "title": "Hiker, 68, rescued in Hong Kong after 10-hour search amid plunge in temperatures",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3378747/hiker-68-rescued-hong-kong-after-10-hour-search-amid-plunge-temperatures",
+      "source": "South China Morning Post",
+      "source_id": "scmp",
+      "category": "economics",
+      "region": "Hong Kong/Asia",
+      "lang": "EN",
+      "published": "2026-12-20T08:03:46+00:00",
+      "summary": "A 68-year-old hiker was rescued from Kowloon Peak in the early hours of Sunday after a nearly 10-hour search operation, as temperatures in Hong Kong plunged to their lowest level this winter. Police said they received a report at 1.55pm on Saturday from the man’s wife, who…",
+      "headline_only": false
+    },
+    {
+      "title": "Morning recap",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-182",
+      "source": "Middle East Eye",
+      "source_id": "middleeasteye",
+      "category": "osint",
+      "region": "MENA",
+      "lang": "EN",
+      "published": "2026-12-20T08:02:39+00:00",
+      "summary": "Morning recap Good morning, Middle East Eye readers, If you are just joining us, here are the key developments from across the region and beyond: * Yemen's Houthis have threatened to strike Saudi Arabia's Red Sea ports after Saudi-led forces targeted Yemen's port of Ras Isa. *…",
+      "headline_only": false
+    },
+    {
+      "title": "Après une nouvelle journée de manifestations, le projet de loi «casseurs-payeurs» annoncé en février à l’Assemblée",
+      "link": "https://www.liberation.fr/politique/apres-une-nouvelle-journee-de-manifestations-le-projet-de-loi-casseurs-payeurs-annonce-en-fevrier-a-lassemblee-20261220_5EOZAFMEDBFMHITEL6ULHNBYGQ/",
+      "source": "Libération",
+      "source_id": "liberation",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T08:01:40+00:00",
+      "summary": "Le Premier ministre a fait cette annonce sur X samedi 19 décembre après une journée marquée, selon le ministre de l’Intérieur, par des heurts et des dégradations.",
+      "headline_only": false
+    },
+    {
+      "title": "Senate confirms Trump's CFPB choice Johnson and other nominees - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSWJoZkZBczNadVRMYVhiYmhYTzdsM0hZVlF2OFhYNnZhYjNWS3JnZk1pcXkzMGxHc1BvSXpxWTN5dTB3NWlkZUxwUEpheTBRUzJ5Z0ZxTkpjeFEyU0JaRzdjMGJobmJTV0hkMWRBd0VNQzZ4d1czaGVXc3RHYzhXSXRoTVFieEVEdE4wSTZhNkQ0OWU2Y2FoVFVvWEduU1RV?oc=5",
+      "source": "Reuters (via Google News – no native RSS)",
+      "source_id": "reuters-via-gnews",
+      "category": "politics",
+      "region": "Global",
+      "lang": "EN",
+      "published": "2026-12-20T08:01:14+00:00",
+      "summary": "Senate confirms Trump's CFPB choice Johnson and other nominees &nbsp;&nbsp; Reuters",
+      "headline_only": true
+    },
+    {
+      "title": "Slide two hands across the face: how experts create AI-related signs for BSL",
+      "link": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
+      "source": "The Guardian – Society",
+      "source_id": "guardian-society",
+      "category": "society",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-12-20T08:00:03+00:00",
+      "summary": "A team of 46 deaf scientists, educators and linguists share their process for adding 100 new terms, which included AI slop, chatbot and deepfake Inventing new signs for British Sign Language users is no easy feat, especially when you’re trying to capture fast-moving concepts…",
+      "headline_only": false
+    },
+    {
+      "title": "Dozens of Palestinians detained by Israeli forces during West Bank raids",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/dozens-palestinians-detained-israeli-forces-during-west-bank-raids",
+      "source": "Middle East Eye",
+      "source_id": "middleeasteye",
+      "category": "osint",
+      "region": "MENA",
+      "lang": "EN",
+      "published": "2026-12-20T07:59:24+00:00",
+      "summary": "Dozens of Palestinians detained by Israeli forces during West Bank raids Israeli forces have detained dozens of Palestinians during raids in the occupied West Bank, the Palestinian news agency Wafa reported: * During raids in the Qalqilya governorate, Israeli forces detained 13…",
+      "headline_only": false
+    },
+    {
+      "title": "En Russie, la répression comme mode de gouvernance paranoïaque",
+      "link": "https://www.mediapart.fr/journal/international/201226/en-russie-la-repression-comme-mode-de-gouvernance-paranoiaque",
+      "source": "Mediapart",
+      "source_id": "mediapart",
+      "category": "osint",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T07:52:58+00:00",
+      "summary": "Depuis l’invasion à grande échelle de l’Ukraine, la répression politique du régime de Vladimir Poutine a changé d’ampleur et de nature. Plus de 6 000 prisonniers politiques, des aveux extorqués sous la torture, des peines de plus de dix ans: elle dépasse de loin celle de l’ère…",
+      "headline_only": false
+    },
+    {
+      "title": "Explosion en Serbie: le renseignement états-unien pointe la Russie, selon le «New York Times»",
+      "link": "https://www.mediapart.fr/journal/international/201226/explosion-en-serbie-le-renseignement-etats-unien-pointe-la-russie-selon-le-new-york-times",
+      "source": "Mediapart",
+      "source_id": "mediapart",
+      "category": "osint",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T07:47:43+00:00",
+      "summary": "Le renseignement états-unien estime que les services secrets russes sont à l’origine de l’explosion d’un site d’armement en Serbie la semaine dernière, a rapporté samedi le «New York Times», alors que Belgrade a sollicité une aide internationale pour l’enquête.",
+      "headline_only": false
+    },
+    {
+      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "source_id": "bbc-sport",
+      "category": "sports",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-12-20T07:45:20+00:00",
+      "summary": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.",
+      "headline_only": false
+    },
+    {
+      "title": "Scènes de chaos en Israël lors d’une manifestation pro-Nétanyahou qui dégénère",
+      "link": "https://www.liberation.fr/international/moyen-orient/scenes-de-chaos-en-israel-lors-dune-manifestation-pro-netanyahou-qui-degenere-20261220_MU2K7LO4NJBLJKFXCQH4V4G5KE/",
+      "source": "Libération",
+      "source_id": "liberation",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T07:38:55+00:00",
+      "summary": "A Tel-Aviv, des heurts d’une intensité inhabituelle entre forces de l’ordre et émeutiers lors du rassemblement initié par l’ancien Premier ministre samedi, ont blessé 29 policiers. 20 personnes ont été interpellées.",
+      "headline_only": false
+    },
+    {
+      "title": "Haney calls out Garcia after beating Paro to unify titles",
+      "link": "https://www.skysports.com/boxing/news/12040/13625992/devin-haney-calls-out-ryan-garcia-after-defeating-liam-paro-by-unanimous-decision-to-wbo-ibf-welterweight-world-boxing-titles",
+      "source": "Sky Sports",
+      "source_id": "sky-sports",
+      "category": "sports",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-12-20T07:33:00+00:00",
+      "summary": "Devin Haney beat Liam Paro by unanimous decision to unify the WBO and IBF welterweight titles - and then called out Ryan Garcia for his next fight.",
+      "headline_only": false
+    },
+    {
+      "title": "Inflation, tax gap char Japan’s all-you-can-eat barbecue joints",
+      "link": "https://www.scmp.com/news/asia/east-asia/article/3378745/inflation-tax-gap-char-japans-all-you-can-eat-barbecue-joints",
+      "source": "South China Morning Post",
+      "source_id": "scmp",
+      "category": "economics",
+      "region": "Hong Kong/Asia",
+      "lang": "EN",
+      "published": "2026-12-20T07:30:05+00:00",
+      "summary": "Bankruptcies among Japan’s yakiniku barbecue restaurants, a national favourite alongside ramen eateries, remain elevated amid rising costs, with a food tax cut possibly further threatening venues where young people have traditionally gathered to socialise. All-you-can-eat menus…",
+      "headline_only": false
+    },
+    {
+      "title": "En librairies : Charlotte Milandri, Wendy Delorme, Sébastien Navarro…",
+      "link": "https://www.liberation.fr/culture/livres/en-librairies-charlotte-milandri-wendy-delorme-sebastien-navarro-20261220_FZNBDBBMHJAMPIQGSN74VZYWAY/",
+      "source": "Libération",
+      "source_id": "liberation",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T07:20:00+00:00",
+      "summary": "Cette semaine, la résurgence des violences de l’enfance, la beauté des Corbières en péril, la poésie du peu, la lettre d’une mère à sa fille et quelques recettes féministes.",
+      "headline_only": false
+    },
+    {
+      "title": "Australia's Home Affairs Department hit in latest cyberattack",
+      "link": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-xml-mrss",
+      "source": "Deutsche Welle",
+      "source_id": "dw-all",
+      "category": "politics",
+      "region": "Germany/Global",
+      "lang": "EN",
+      "published": "2026-12-20T07:13:00+00:00",
+      "summary": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
+      "headline_only": false
+    },
+    {
+      "title": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/massacre-them-all-french-pupils-jewish-schools-sent-help-israeli-army",
+      "source": "Middle East Eye",
+      "source_id": "middleeasteye",
+      "category": "osint",
+      "region": "MENA",
+      "lang": "EN",
+      "published": "2026-12-20T07:06:46+00:00",
+      "summary": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide French Education Minister Edouard Geffray announced an inquiry after an investigation by the media outlet Disclose revealed that private Jewish schools had sent more than 150…",
+      "headline_only": false
+    },
+    {
+      "title": "Allen stars as Bills clinch AFC East title while Seahawks beat Eagles",
+      "link": "https://www.skysports.com/nfl/news/12040/13625981/nfl-buffalo-bills-clinch-afc-east-title-with-win-over-chicago-bears-as-seattle-seahawks-beat-philadelphia-eagles",
+      "source": "Sky Sports",
+      "source_id": "sky-sports",
+      "category": "sports",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-12-20T07:02:00+00:00",
+      "summary": "Josh Allen threw four touchdown passes and the Bills rallied from a 14-point, first-half deficit to beat the Chicago Bears 34-28 on Saturday night and clinch Buffalo their sixth AFC East title in seven years.",
+      "headline_only": false
+    },
+    {
+      "title": "Masculinisme: derrière les influenceurs, un business bien rodé",
+      "link": "https://www.rfi.fr/fr/monde/20261220-masculinisme-des-discours-toujours-plus-s%C3%A9duisants-%C3%A0-travers-le-mondentoique",
+      "source": "RFI",
+      "source_id": "rfi-fr",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T07:00:58+00:00",
+      "summary": "Se sentir enfin à sa place, reprendre confiance, réincarner son rôle traditionnel dans la société : c'est ce que viennent chercher ces jeunes hommes dans les contenus masculinistes. Éclairage sur les ressorts d'un mouvement antiféministe qui séduit bien au-delà de sa sphère…",
+      "headline_only": false
+    },
+    {
+      "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+      "link": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+      "source": "The Guardian – Business",
+      "source_id": "guardian-business",
+      "category": "finance",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-12-20T07:00:02+00:00",
+      "summary": "Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145 The cost of cleaning up the vast Sellafield nuclear waste dump has jumped by £40bn in a single year, and it will take 25 years longer to complete than previously…",
+      "headline_only": false
+    },
+    {
+      "title": "US Senate sends college sports overhaul to Trump - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnRwVGZpd0YxZ3dJNm5Td2RtSE5KV3VwR3ZoTmRUT05fRW1YZW92d1lFZUJEZUdOODhaanl3NmhaME1lXzZmNm13NnJDUmEzNkpRQjRGQXQxVW1veS1Ja3Jjc0hsbWRuNWpWb0NlSElYbVNRQXAxRFhtcXVMUU1VeE55QTVOWUJQYzlCT2pvMFJxMFg0?oc=5",
+      "source": "Reuters (via Google News – no native RSS)",
+      "source_id": "reuters-via-gnews",
+      "category": "politics",
+      "region": "Global",
+      "lang": "EN",
+      "published": "2026-12-20T06:55:04+00:00",
+      "summary": "US Senate sends college sports overhaul to Trump &nbsp;&nbsp; Reuters",
+      "headline_only": true
+    },
+    {
+      "title": "Two young girls mauled by dog on NSW Central Coast",
+      "link": "https://www.abc.net.au/news/2026-12-20/two-girls-mauled-by-dog-killarney-vale-nsw-central-coast/107521862",
+      "source": "ABC News Australia",
+      "source_id": "abc-au",
+      "category": "society",
+      "region": "Australia",
+      "lang": "EN",
+      "published": "2026-12-20T06:47:25+00:00",
+      "summary": "Two girls, aged four and two, are being treated for injuries after a dog attack at a Killarney Vale home on the NSW Central Coast.",
+      "headline_only": false
+    },
+    {
+      "title": "India news: Army divers join rescue efforts at coal mine",
+      "link": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-xml-mrss",
+      "source": "Deutsche Welle",
+      "source_id": "dw-all",
+      "category": "politics",
+      "region": "Germany/Global",
+      "lang": "EN",
+      "published": "2026-12-20T06:45:00+00:00",
+      "summary": "Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week. DW has more.",
+      "headline_only": false
+    },
+    {
+      "title": "Australie: le ministère de l'Intérieur ciblé par une nouvelle cyberattaque dans le pays",
+      "link": "https://www.rfi.fr/fr/asie-pacifique/20261220-australie-le-minist%C3%A8re-de-l-int%C3%A9rieur-cibl%C3%A9-par-une-nouvelle-cyberattaque-dans-le-pays",
+      "source": "RFI",
+      "source_id": "rfi-fr",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T06:44:28+00:00",
+      "summary": "Le ministère de l'Intérieur australien a annoncé, dimanche 20 décembre, enquêter sur une cyberattaque contre certains de ses services. Il s’agit de la dernière en date d'une liste croissante d'incidents qui ont touché depuis le début du mois des entreprises ou institutions du…",
+      "headline_only": false
+    },
+    {
+      "title": "US Congressman joins Democrats opposing $7bn Israel arms sale",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-congressman-joins-democrats-opposing-7bn-israel-arms-sale",
+      "source": "Middle East Eye",
+      "source_id": "middleeasteye",
+      "category": "osint",
+      "region": "MENA",
+      "lang": "EN",
+      "published": "2026-12-20T06:41:10+00:00",
+      "summary": "US Congressman joins Democrats opposing $7bn Israel arms sale US Congressman Johnny Olszewski has joined a chorus of Democrats opposing a $7bn weapons sale to Israel, saying: \"Americans deserve to know that their tax dollars are being spent responsibly.\" \"That's what makes the…",
+      "headline_only": false
+    },
+    {
+      "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "source_id": "bbc-sport",
+      "category": "sports",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-12-20T06:37:35+00:00",
+      "summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+      "headline_only": false
+    },
+    {
+      "title": "Paro outclassed by home favourite in world title bout",
+      "link": "https://www.abc.net.au/news/2026-12-20/boxing-liam-paro-devin-haney-world-title-welterweight/107521566",
+      "source": "ABC News Australia",
+      "source_id": "abc-au",
+      "category": "society",
+      "region": "Australia",
+      "lang": "EN",
+      "published": "2026-12-20T06:36:37+00:00",
+      "summary": "Australia's Liam Paro loses his IBF boxing welterweight title against former sparring partner and American WBO champion Devin Haney.",
+      "headline_only": false
+    },
+    {
+      "title": "Israeli air strike kills two, wounds several others in Gaza",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-airstrike-kills-two-wounds-several-others-gaza",
+      "source": "Middle East Eye",
+      "source_id": "middleeasteye",
+      "category": "osint",
+      "region": "MENA",
+      "lang": "EN",
+      "published": "2026-12-20T06:20:41+00:00",
+      "summary": "Israeli air strike kills two, wounds several others in Gaza Two people have been killed and several others wounded in an Israeli air strike south of Deir el-Balah in the central Gaza Strip, Al Jazeera reported, citing a source at Al-Aqsa Martyrs Hospital. The deaths bring the…",
+      "headline_only": false
+    },
+    {
+      "title": "Pacific Highway traffic delays as crews clear toxic hazard after truck rollover",
+      "link": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
+      "source": "ABC News Australia",
+      "source_id": "abc-au",
+      "category": "society",
+      "region": "Australia",
+      "lang": "EN",
+      "published": "2026-12-20T06:18:11+00:00",
+      "summary": "A major highway closure stalls Christmas plans for travellers as specialist hazmat crews work to remove 2,000 litres of toxic, highly flammable liquid after a truck rollover.",
+      "headline_only": false
+    },
+    {
+      "title": "Explosion en Serbie: les renseignements américains pointent Moscou du doigt, selon le New York Times",
+      "link": "https://www.rfi.fr/fr/europe/20261220-explosion-en-serbie-les-renseignements-am%C3%A9ricains-pointent-moscou-du-doigt-selon-le-new-york-times",
+      "source": "RFI",
+      "source_id": "rfi-fr",
+      "category": "society",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T06:08:59+00:00",
+      "summary": "Le renseignement américain estime que les services secrets russes sont à l'origine de l'explosion d'un site d'armement en Serbie la semaine dernière, a rapporté samedi 19 décembre le New York Times. Pour lever le voile sur l’incident, Belgrade a sollicité une aide…",
+      "headline_only": false
+    },
     {
       "title": "Miscommunication led to grandmother's hospital morphine overdose, inquest finds",
       "link": "https://www.abc.net.au/news/2026-12-20/qld-inquest-findings-into-sheila-thurlow-morphine-death/107521440",
@@ -260,6 +1424,42 @@
       "lang": "EN",
       "published": "2026-12-20T06:04:32+00:00",
       "summary": "Sheila Thurlow died in June 2022 after being given a lethal dose of morphine during a procedure to insert a pain pump into her spine.",
+      "headline_only": false
+    },
+    {
+      "title": "Iran bans sale of GTA 6 over violence and nudity, gaming regulator says",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-bans-sale-gta-6-over-violence-and-nudity-gaming-regulator-says",
+      "source": "Middle East Eye",
+      "source_id": "middleeasteye",
+      "category": "osint",
+      "region": "MENA",
+      "lang": "EN",
+      "published": "2026-12-20T06:02:11+00:00",
+      "summary": "Iran bans sale of GTA 6 over violence and nudity, gaming regulator says Iranian judicial authorities have banned the release and distribution of the latest instalment of Grand Theft Auto (GTA VI) over content including violence and nudity, the country's gaming regulator said.…",
+      "headline_only": false
+    },
+    {
+      "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+      "link": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+      "source": "The Guardian – World",
+      "source_id": "guardian-world",
+      "category": "politics",
+      "region": "UK/Global",
+      "lang": "EN",
+      "published": "2026-12-20T06:00:59+00:00",
+      "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say…",
+      "headline_only": false
+    },
+    {
+      "title": "Foreign ministers of Iran and Pakistan discuss bilateral, regional issues",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/foreign-ministers-iran-and-pakistan-discuss-bilateral-regional-issues",
+      "source": "Middle East Eye",
+      "source_id": "middleeasteye",
+      "category": "osint",
+      "region": "MENA",
+      "lang": "EN",
+      "published": "2026-12-20T05:45:01+00:00",
+      "summary": "Foreign ministers of Iran and Pakistan discuss bilateral, regional issues Iran’s Foreign Minister Abbas Araghchi and his Pakistani counterpart, Mohammad Ishaq Dar, have discussed “bilateral issues and the latest regional developments in a phone call” on Saturday. Pakistan’s…",
       "headline_only": false
     },
     {
@@ -275,15 +1475,27 @@
       "headline_only": false
     },
     {
-      "title": "Warning to stay indoors as toxic smoke billows from Irymple industrial fire",
-      "link": "https://www.abc.net.au/news/2026-12-20/industrial-fire-in-irymple/107521634",
-      "source": "ABC News Australia",
-      "source_id": "abc-au",
+      "title": "Israël: Jean-Noël Barrot en visite pour renouer des relations dégradées",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-jean-no%C3%ABl-barrot-en-visite-dans-l-%C3%A9tat-h%C3%A9breu-pour-renouer-des-relations-d%C3%A9grad%C3%A9es",
+      "source": "RFI",
+      "source_id": "rfi-fr",
       "category": "society",
-      "region": "Australia",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T05:30:50+00:00",
+      "summary": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, est en visite en Israël ce dimanche 20 décembre. Il y rencontrera notamment son homologue Yair Lapid, récemment entré en fonction dans le nouveau gouvernement de l'État hébreu qui affiche sa différence avec les…",
+      "headline_only": false
+    },
+    {
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "source_id": "bbc-world",
+      "category": "politics",
+      "region": "UK/Global",
       "lang": "EN",
-      "published": "2026-12-20T05:36:17+00:00",
-      "summary": "The fire, which is believed to involve potentially hazardous chemicals, was burning out-of-control as Mildura hit a high of 36C.",
+      "published": "2026-12-20T05:26:43+00:00",
+      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
       "headline_only": false
     },
     {
@@ -295,56 +1507,32 @@
       "region": "MENA",
       "lang": "EN",
       "published": "2026-12-20T05:18:44+00:00",
-      "summary": "Iran's military chief warns of 'greater risk' to US troops if war resumes Iran's military chief Major General Ali Abdollahi has warned that any new military confrontation with Iran would put the lives of American troops at even greater risk than in previous wars imposed on…",
+      "summary": "Iran's military chief warns of 'greater risk' to US troops if war resumes Iran's military chief, Major General Ali Abdollahi, has warned that any new military confrontation with Iran would put the lives of US troops at even greater risk than in previous wars imposed on Iran. In…",
       "headline_only": false
     },
     {
-      "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
-      "link": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
-      "source": "Al Jazeera",
-      "source_id": "aljazeera-all",
-      "category": "politics",
-      "region": "Global/MENA",
-      "lang": "EN",
-      "published": "2026-12-20T05:17:46+00:00",
-      "summary": "Police across Uttar Pradesh shoot the accused in &#039;half encounters&#039; as part of a pattern of extrajudicial punishment.",
-      "headline_only": false
-    },
-    {
-      "title": "Apollo Noir, l’odyssée de son espace",
-      "link": "https://www.liberation.fr/culture/musique/apollo-noir-lodyssee-de-son-espace-20261220_K3UVFR5DLNDUDNTLXIN4M2ISAY/",
-      "source": "Libération",
-      "source_id": "liberation",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-20T05:14:00+00:00",
-      "summary": "Prolifique et singulier, le Français livre son second album de l’année, «Hyper», alliage de nostalgie et de modernité angoissée.",
-      "headline_only": false
-    },
-    {
-      "title": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
+      "title": "L’exercice du pouvoir, selon Emmanuel Macron : le documentaire du « Monde » dans les coulisses de l’Elysée",
+      "link": "https://www.lemonde.fr/politique/video/2026/12/20/l-exercice-du-pouvoir-selon-emmanuel-macron-le-documentaire-du-monde-dans-les-coulisses-de-l-elysee_6823683_823448.html",
       "source": "Le Monde",
       "source_id": "lemonde-une",
       "category": "economics",
       "region": "France",
       "lang": "FR",
-      "published": "2026-12-20T05:00:41+00:00",
-      "summary": "Certains propriétaires critiquent les mesures réalisées par la préfecture pour déterminer la nouvelle limite du rivage, dans cette zone menacée par la montée du niveau de la mer et l’érosion. Une dizaine de maisons et 200 emplacements de campings pourraient passer dans le…",
+      "published": "2026-12-20T05:00:21+00:00",
+      "summary": "Depuis son élection en 2017, le président de la République, qui promettait une ascension de la société civile au pouvoir, a surtout incarné une verticalisation du rapport entre l’Elysée et le reste du pays. Dans ce documentaire inédit, nos journalistes racontent les coulisses…",
       "headline_only": false
     },
     {
-      "title": "Gratitude doesn’t have to be a platitude",
-      "link": "https://www.ft.com/content/c6c96241-599a-4dd7-ac33-cf2b481f24d3?syn-25a6b1a6=1",
-      "source": "Financial Times (headlines only – paywalled)",
-      "source_id": "ft-headlines",
-      "category": "finance",
-      "region": "UK/Europe",
-      "lang": "EN",
-      "published": "2026-12-20T05:00:11+00:00",
-      "summary": "This is a good time of year for remembering that your ability to make the most of your life is partly in your own hands",
-      "headline_only": true
+      "title": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
+      "source": "Le Monde",
+      "source_id": "lemonde-une",
+      "category": "economics",
+      "region": "France",
+      "lang": "FR",
+      "published": "2026-12-20T05:00:21+00:00",
+      "summary": "Le CAC 40 cherche depuis un an une option libérale susceptible d’éviter le duel entre Marine Le Pen et Jean-Luc Mélenchon au second tour de la présidentielle. Edouard Philippe a déçu. Jordan Bardella a été testé. C’est désormais le tour de David Lisnard.",
+      "headline_only": false
     },
     {
       "title": "Foie gras, turkey and politics: France gears up for divisive Christmas",
@@ -359,28 +1547,16 @@
       "headline_only": true
     },
     {
-      "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
-      "link": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1",
+      "title": "Europe warned of threat to tax revenues from AI revolution",
+      "link": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
       "source": "Financial Times (headlines only – paywalled)",
       "source_id": "ft-headlines",
       "category": "finance",
       "region": "UK/Europe",
       "lang": "EN",
-      "published": "2026-12-20T05:00:11+00:00",
-      "summary": "Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes",
+      "published": "2026-12-20T05:00:02+00:00",
+      "summary": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
       "headline_only": true
-    },
-    {
-      "title": "What a rare parade invite reveals about India-Sri Lanka ties",
-      "link": "https://www.scmp.com/week-asia/politics/article/3378687/what-rare-parade-invite-reveals-about-india-sri-lanka-ties",
-      "source": "South China Morning Post",
-      "source_id": "scmp",
-      "category": "economics",
-      "region": "Hong Kong/Asia",
-      "lang": "EN",
-      "published": "2026-12-20T05:00:07+00:00",
-      "summary": "Sri Lanka’s president is set to appear as guest of honour at India’s Republic Day parade next month, a rare invitation that analysts say reflects Colombo’s growing tilt towards New Delhi and away from Beijing. Anura Kumara Dissanayake is expected to attend the celebrations on…",
-      "headline_only": false
     },
     {
       "title": "How Iran fought back",
@@ -407,100 +1583,16 @@
       "headline_only": true
     },
     {
-      "title": "Australia's Home Affairs hit by cyber attack affecting online services",
-      "link": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
-      "source": "ABC News Australia",
-      "source_id": "abc-au",
-      "category": "society",
-      "region": "Australia",
+      "title": "Sovereign wealth funds review UK property investments ahead of new tax",
+      "link": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
+      "source": "Financial Times (headlines only – paywalled)",
+      "source_id": "ft-headlines",
+      "category": "finance",
+      "region": "UK/Europe",
       "lang": "EN",
-      "published": "2026-12-20T04:59:12+00:00",
-      "summary": "The department's website says it is \"responding to a cyber incident affecting a limited number of non-core online services\".",
-      "headline_only": false
-    },
-    {
-      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-      "source": "Reuters (via Google News – no native RSS)",
-      "source_id": "reuters-via-gnews",
-      "category": "politics",
-      "region": "Global",
-      "lang": "EN",
-      "published": "2026-12-20T04:58:53+00:00",
-      "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent &nbsp;&nbsp; Reuters",
+      "published": "2026-12-20T05:00:02+00:00",
+      "summary": "Major investors in real estate such as Norway’s Norges Bank Investment Management and Singapore’s GIC consider impact on future projects",
       "headline_only": true
-    },
-    {
-      "title": "Jewish leader challenges Coalition over opposition to hate speech laws",
-      "link": "https://www.abc.net.au/news/2026-12-20/bondi-terror-attack-hate-speech-antisemitism/107521092",
-      "source": "ABC News Australia",
-      "source_id": "abc-au",
-      "category": "society",
-      "region": "Australia",
-      "lang": "EN",
-      "published": "2026-12-20T04:46:36+00:00",
-      "summary": "The federal government says it is open to reviving the legislation, but only with support from the federal opposition.",
-      "headline_only": false
-    },
-    {
-      "title": "Australian astronaut 'deeply disappointed' after failed space flight bid",
-      "link": "https://www.abc.net.au/news/2026-12-20/katherine-bennell-pegg-responds-to-failed-bid-for-space-flight/107521480",
-      "source": "ABC News Australia",
-      "source_id": "abc-au",
-      "category": "society",
-      "region": "Australia",
-      "lang": "EN",
-      "published": "2026-12-20T04:45:45+00:00",
-      "summary": "Astronaut Katherine Bennell-Pegg says she will continue to advocate for investment in space, writing that she always hoped her astronaut training \"would be the beginning of something for Australia, rather than the culmination of it\".",
-      "headline_only": false
-    },
-    {
-      "title": "Rubio says Trump and Eisenkot to discuss regional issues",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-trump-and-eisenkot-discuss-regional-issues",
-      "source": "Middle East Eye",
-      "source_id": "middleeasteye",
-      "category": "osint",
-      "region": "MENA",
-      "lang": "EN",
-      "published": "2026-12-20T04:38:23+00:00",
-      "summary": "Rubio says Trump and Eisenkot to discuss regional issues US Secretary of State Marco Rubio says President Donald Trump has spoken with Israel’s new Prime Minister Gadi Eisenkot twice by phone, and the two leaders will discuss Lebanon, Syria and Gaza besides Iran. In an…",
-      "headline_only": false
-    },
-    {
-      "title": "Elderly pair dead after rollover crash in rural Tasmania",
-      "link": "https://www.abc.net.au/news/2026-12-20/couple-80s-double-fatal-rollover-crash-buckland-tasmania/107521526",
-      "source": "ABC News Australia",
-      "source_id": "abc-au",
-      "category": "society",
-      "region": "Australia",
-      "lang": "EN",
-      "published": "2026-12-20T04:37:18+00:00",
-      "summary": "A man and woman in their 80s are dead after the car they were in ran off the road and rolled several times in a paddock in rural Tasmania.",
-      "headline_only": false
-    },
-    {
-      "title": "US strike on alleged drug boat in Caribbean kills four",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
-      "source": "Al Jazeera",
-      "source_id": "aljazeera-all",
-      "category": "politics",
-      "region": "Global/MENA",
-      "lang": "EN",
-      "published": "2026-12-20T04:32:33+00:00",
-      "summary": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
-      "headline_only": false
-    },
-    {
-      "title": "EN DIRECT, guerre en Ukraine : les attaques de drones contre trois navires marchands en mer Noire, attribuées à la Russie, continuent de susciter des réactions",
-      "link": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-les-attaques-de-drones-contre-trois-navires-marchands-en-mer-noire-attribuees-a-la-russie-continue-de-susciter-des-reactions_6823647_3210.html",
-      "source": "Le Monde",
-      "source_id": "lemonde-une",
-      "category": "economics",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-20T04:31:58+00:00",
-      "summary": "L’UE a annoncé préparer « un protocole d’urgence » en cas « d’actes hostiles » envers ses Etats membres. La Roumanie a abattu, samedi après-midi, un drone ayant violé son espace aérien au-dessus de la mer Noire, au lendemain d’attaques contre des bateaux marchands à proximité…",
-      "headline_only": false
     },
     {
       "title": "Présidentielle 2027 : François Hollande, la stratégie du centre pour espérer évincer Raphaël Glucksmann",
@@ -510,200 +1602,20 @@
       "category": "economics",
       "region": "France",
       "lang": "FR",
-      "published": "2026-12-20T04:30:10+00:00",
+      "published": "2026-12-20T04:30:07+00:00",
       "summary": "Sans être encore officiellement candidat, l’ex-président socialiste intensifie sa campagne, et continue de défendre l’idée qu’il faut cibler les 30 % à 35 % d’électeurs situés au centre. Très apprécié de nombreux élus dans cette partie de l’échiquier politique, il est vu par…",
       "headline_only": false
     },
     {
-      "title": "Extended outage spoils Christmas trade in Harvey",
-      "link": "https://www.abc.net.au/news/2026-12-20/telstra-mobile-outage-harvey/107519790",
-      "source": "ABC News Australia",
-      "source_id": "abc-au",
-      "category": "society",
-      "region": "Australia",
-      "lang": "EN",
-      "published": "2026-12-20T04:28:01+00:00",
-      "summary": "Small businesses in the town of Harvey say a five-day Telstra outage has spoiled holiday trade during their busiest time of year.",
-      "headline_only": false
-    },
-    {
-      "title": "Army divers join India coal mine rescue, scant hope of survivors a week on - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5",
-      "source": "Reuters (via Google News – no native RSS)",
-      "source_id": "reuters-via-gnews",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "source_id": "bbc-world",
       "category": "politics",
-      "region": "Global",
+      "region": "UK/Global",
       "lang": "EN",
-      "published": "2026-12-20T04:18:08+00:00",
-      "summary": "Army divers join India coal mine rescue, scant hope of survivors a week on &nbsp;&nbsp; Reuters",
-      "headline_only": true
-    },
-    {
-      "title": "Jordan executes three men over deadly church attack, state media says - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
-      "source": "Reuters (via Google News – no native RSS)",
-      "source_id": "reuters-via-gnews",
-      "category": "politics",
-      "region": "Global",
-      "lang": "EN",
-      "published": "2026-12-20T04:17:42+00:00",
-      "summary": "Jordan executes three men over deadly church attack, state media says &nbsp;&nbsp; Reuters",
-      "headline_only": true
-    },
-    {
-      "title": "Le Nigeria, deuxième pays aux conflits les plus meurtriers au monde, selon l'ONG Acled",
-      "link": "https://www.rfi.fr/fr/afrique/20261220-le-nigeria-deuxi%C3%A8me-pays-aux-conflits-les-plus-meurtriers-au-monde-selon-l-ong-acled",
-      "source": "RFI",
-      "source_id": "rfi-fr",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-20T04:12:40+00:00",
-      "summary": "Dans son index 2026 sur les conflits dans le monde, l'ONG Acled classe le Nigeria au deuxième rang des États où les violences font le plus de morts, tout juste derrière l'Ukraine. Selon le rapport d'Acled, le pays le plus peuplé d'Afrique est même celui qui enregistre le plus…",
-      "headline_only": false
-    },
-    {
-      "title": "Dampier's 60 years of cyclones, iron ore bustle and Red Dog",
-      "link": "https://www.abc.net.au/news/2026-12-20/dampier-famed-for-red-dog-and-iron-marks-60-years/107408662",
-      "source": "ABC News Australia",
-      "source_id": "abc-au",
-      "category": "society",
-      "region": "Australia",
-      "lang": "EN",
-      "published": "2026-12-20T04:00:57+00:00",
-      "summary": "In the WA mining town, there are three statues of Australia's most famous canine, but locals say this is just one tale of their remarkable home.",
-      "headline_only": false
-    },
-    {
-      "title": "Dogged survival: Hong Kong animal shelter plans long-term stay after avoiding eviction",
-      "link": "https://www.scmp.com/news/hong-kong/society/article/3378738/dogged-survival-hong-kong-animal-shelter-plans-long-term-stay-after-avoiding-eviction",
-      "source": "South China Morning Post",
-      "source_id": "scmp",
-      "category": "economics",
-      "region": "Hong Kong/Asia",
-      "lang": "EN",
-      "published": "2026-12-20T04:00:17+00:00",
-      "summary": "Beyond the narrow roads in the mountains of Hong Kong’s Sai Kung, near a few stand-alone residential buildings in Tai Lam Wu, lies a 1,630-square-metre (17,500 square feet) kennel that is home to around 200 dogs. At the rescue centre run by Sai Kung Stray Friends Foundation,…",
-      "headline_only": false
-    },
-    {
-      "title": "Relics of 10,000-year-old marine civilisation unearthed in eastern China",
-      "link": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china",
-      "source": "South China Morning Post",
-      "source_id": "scmp",
-      "category": "economics",
-      "region": "Hong Kong/Asia",
-      "lang": "EN",
-      "published": "2026-12-20T04:00:14+00:00",
-      "summary": "In northern Ningbo, Zhejiang province, not far from China’s east coast, a routine pre-construction geological survey for a wholesale seafood market unexpectedly breached an ancient “time capsule” – a slice of prehistory sealed nearly 40 metres (over 130 feet) underground. When…",
-      "headline_only": false
-    },
-    {
-      "title": "Can China’s CATL power Indonesia’s EV battery ambitions?",
-      "link": "https://www.scmp.com/week-asia/economics/article/3378640/can-chinas-catl-power-indonesias-ev-battery-ambitions",
-      "source": "South China Morning Post",
-      "source_id": "scmp",
-      "category": "economics",
-      "region": "Hong Kong/Asia",
-      "lang": "EN",
-      "published": "2026-12-20T04:00:08+00:00",
-      "summary": "Indonesia’s new joint venture with the world’s largest maker of electric-vehicle batteries has given the country a major boost in its bid to build a comprehensive EV supply chain, according to analysts. But they warn that untapped domestic demand, gaps in infrastructure and…",
-      "headline_only": false
-    },
-    {
-      "title": "Hamas accuses Eisenkot of violating Gaza Board of Peace commitments",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-eisenkot-violating-gaza-board-peace-commitments",
-      "source": "Middle East Eye",
-      "source_id": "middleeasteye",
-      "category": "osint",
-      "region": "MENA",
-      "lang": "EN",
-      "published": "2026-12-20T03:56:36+00:00",
-      "summary": "Hamas accuses Eisenkot of violating Gaza Board of Peace commitments Basem Naim, a member of Hamas's political bureau, has accused Eisenkot of showing a “blatant disregard for everything agreed upon” with Trump’s Board of Peace, after the Israeli leader said the military…",
-      "headline_only": false
-    },
-    {
-      "title": "Australia’s Department of Home Affairs hit by cyberattack",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-      "source": "Al Jazeera",
-      "source_id": "aljazeera-all",
-      "category": "politics",
-      "region": "Global/MENA",
-      "lang": "EN",
-      "published": "2026-12-20T03:55:02+00:00",
-      "summary": "Australia’s most powerful government department has come under cyber attack.",
-      "headline_only": false
-    },
-    {
-      "title": "US Vice President JD Vance jeered at conservative convention",
-      "link": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
-      "source": "Al Jazeera",
-      "source_id": "aljazeera-all",
-      "category": "politics",
-      "region": "Global/MENA",
-      "lang": "EN",
-      "published": "2026-12-20T03:47:48+00:00",
-      "summary": "When Vance takes the stage at the Turning Point event, young men in the crowd chant &#039;Never Vance&#039; and &#039;End the war&#039;.",
-      "headline_only": false
-    },
-    {
-      "title": "Cuba fires back at Trump’s toppling threats with ‘hell on Earth’ warning",
-      "link": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning",
-      "source": "South China Morning Post",
-      "source_id": "scmp",
-      "category": "economics",
-      "region": "Hong Kong/Asia",
-      "lang": "EN",
-      "published": "2026-12-20T03:45:05+00:00",
-      "summary": "President Miguel Diaz-Canel vowed on Saturday that anyone who attacks Cuba would find “hell on Earth”, delivering a stark response to threats from his US counterpart Donald Trump. Diaz-Canel said he did not want a military confrontation with the United States but cautioned that…",
-      "headline_only": false
-    },
-    {
-      "title": "'Learn to tell the truth': Melania Trump hits back at Epstein files claim",
-      "link": "https://www.abc.net.au/news/2026-12-20/melania-trump-accuses-kentucky-thomas-massie-epstein-files/107521334",
-      "source": "ABC News Australia",
-      "source_id": "abc-au",
-      "category": "society",
-      "region": "Australia",
-      "lang": "EN",
-      "published": "2026-12-20T03:44:35+00:00",
-      "summary": "US First Lady accuses a Republican politician of spreading \"baseless lies\" about her and Jeffrey Epstein after the president's opposition to disclosing more Epstein files stoked speculation.",
-      "headline_only": false
-    },
-    {
-      "title": "Thief robs Brazilian reporter live on air",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
-      "source": "Al Jazeera",
-      "source_id": "aljazeera-all",
-      "category": "politics",
-      "region": "Global/MENA",
-      "lang": "EN",
-      "published": "2026-12-20T03:41:10+00:00",
-      "summary": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.",
-      "headline_only": false
-    },
-    {
-      "title": "Jordan hangs nine terror convicts in largest mass execution since 2017",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-hangs-nine-terror-convicts-largest-mass-execution-2017",
-      "source": "Middle East Eye",
-      "source_id": "middleeasteye",
-      "category": "osint",
-      "region": "MENA",
-      "lang": "EN",
-      "published": "2026-12-20T03:39:35+00:00",
-      "summary": "Jordan hangs nine terror convicts in largest mass execution since 2017 Jordan hanged nine people convicted of terrorism offences on Sunday, a government spokesperson said, in the country's largest mass execution in nearly a decade. \"At dawn on Sunday, 20 December 2026, death…",
-      "headline_only": false
-    },
-    {
-      "title": "5.7 magnitude earthquake hits eastern Turkiye",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-      "source": "Al Jazeera",
-      "source_id": "aljazeera-all",
-      "category": "politics",
-      "region": "Global/MENA",
-      "lang": "EN",
-      "published": "2026-12-20T03:32:09+00:00",
-      "summary": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye&#039;s Van province Sunday morning.",
+      "published": "2026-12-20T04:15:07+00:00",
+      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
       "headline_only": false
     },
     {
@@ -719,16 +1631,28 @@
       "headline_only": false
     },
     {
-      "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
-      "link": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
-      "source": "Al Jazeera",
-      "source_id": "aljazeera-all",
-      "category": "politics",
-      "region": "Global/MENA",
+      "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "link": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+      "source": "The Guardian – Business",
+      "source_id": "guardian-business",
+      "category": "finance",
+      "region": "UK",
       "lang": "EN",
-      "published": "2026-12-20T03:14:20+00:00",
-      "summary": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
+      "published": "2026-12-20T03:19:54+00:00",
+      "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a…",
       "headline_only": false
+    },
+    {
+      "title": "US strike on alleged drug boat in Caribbean kills four - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG5Vbko1LVJnRXhmUU5ORjVRblVLMzdtYS12QnVkYjZ3MktHcUEtT09Rc09hZHRRdG03YW5fNTVkZkNKY3dUTEFfR2ROWm10XzlWZzAtdHBWVkU1WnJteC1QeXdSNGZiMU1veEgyaVVxbGJ5NWhJSnBWZDZfc0FTWWllNW9vcnEwdlZGWHBWVkhwNWk1?oc=5",
+      "source": "Reuters (via Google News – no native RSS)",
+      "source_id": "reuters-via-gnews",
+      "category": "politics",
+      "region": "Global",
+      "lang": "EN",
+      "published": "2026-12-20T03:17:16+00:00",
+      "summary": "US strike on alleged drug boat in Caribbean kills four &nbsp;&nbsp; Reuters",
+      "headline_only": true
     },
     {
       "title": "Jordan executes perpetrators of deadly church attack, state TV says - Reuters",
@@ -743,102 +1667,6 @@
       "headline_only": true
     },
     {
-      "title": "Jordan executes October church attack perpetrators",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-executes-october-church-attack-perpetrators",
-      "source": "Middle East Eye",
-      "source_id": "middleeasteye",
-      "category": "osint",
-      "region": "MENA",
-      "lang": "EN",
-      "published": "2026-12-20T03:00:53+00:00",
-      "summary": "Jordan executes October church attack perpetrators Jordan early on Sunday executed perpetrators of a church attack that killed nine people in October in what was a rare assault on the country's Christian minority, the Jordanian state TV reported. The attack in Karak governorate…",
-      "headline_only": false
-    },
-    {
-      "title": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
-      "source": "South China Morning Post",
-      "source_id": "scmp",
-      "category": "economics",
-      "region": "Hong Kong/Asia",
-      "lang": "EN",
-      "published": "2026-12-20T03:00:05+00:00",
-      "summary": "In the age of artificial intelligence, the hardest part of applied mathematics is no longer solving equations – it is figuring out what the problems actually are, according to a leading Hong Kong-based scholar. The remark comes after OpenAI released 12 mathematics manuscripts…",
-      "headline_only": false
-    },
-    {
-      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-      "source": "Al Jazeera",
-      "source_id": "aljazeera-all",
-      "category": "politics",
-      "region": "Global/MENA",
-      "lang": "EN",
-      "published": "2026-12-20T02:47:23+00:00",
-      "summary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
-      "headline_only": false
-    },
-    {
-      "title": "Hezbollah to hold Beirut rally, chief's televised address in front of PM headquarters planned",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-hold-beirut-rally-chiefs-televised-address-front-pm",
-      "source": "Middle East Eye",
-      "source_id": "middleeasteye",
-      "category": "osint",
-      "region": "MENA",
-      "lang": "EN",
-      "published": "2026-12-20T02:44:53+00:00",
-      "summary": "Hezbollah to hold Beirut rally, chief's televised address in front of PM headquarters planned Hezbollah supporters are set to hold an unprecedented show of force in central Beirut on Sunday, part of nearly three weeks of protests against the authorities, who have committed to…",
-      "headline_only": false
-    },
-    {
-      "title": "Hong Kong temperatures to drop to a low of 9 degrees in urban areas",
-      "link": "https://www.scmp.com/news/hong-kong/society/article/3378737/hong-kong-records-103-degrees-winter-low-amid-strong-monsoon-signal",
-      "source": "South China Morning Post",
-      "source_id": "scmp",
-      "category": "economics",
-      "region": "Hong Kong/Asia",
-      "lang": "EN",
-      "published": "2026-12-20T02:31:26+00:00",
-      "summary": "Temperatures in Hong Kong’s urban areas are expected to drop to a low of nine degrees Celsius (48.2 Fahrenheit) on Sunday night and Monday morning due to an intense winter monsoon, with cool weather forecast over the Christmas period, according to the Observatory. The city’s…",
-      "headline_only": false
-    },
-    {
-      "title": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
-      "source": "South China Morning Post",
-      "source_id": "scmp",
-      "category": "economics",
-      "region": "Hong Kong/Asia",
-      "lang": "EN",
-      "published": "2026-12-20T02:24:58+00:00",
-      "summary": "US Vice-President J.D. Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the Iran war and its future following losses in last month’s midterm…",
-      "headline_only": false
-    },
-    {
-      "title": "Thousands join Israel’s biggest protest yet against new government",
-      "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-      "source": "Al Jazeera",
-      "source_id": "aljazeera-all",
-      "category": "politics",
-      "region": "Global/MENA",
-      "lang": "EN",
-      "published": "2026-12-20T02:13:56+00:00",
-      "summary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
-      "headline_only": false
-    },
-    {
-      "title": "‘Shanghai Papa’ funds surgery for Chinese girl who crawled to move – now wins races",
-      "link": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races",
-      "source": "South China Morning Post",
-      "source_id": "scmp",
-      "category": "economics",
-      "region": "Hong Kong/Asia",
-      "lang": "EN",
-      "published": "2026-12-20T02:11:53+00:00",
-      "summary": "A 15-year-old girl from China recently won gold at her provincial games for persons with disabilities. But eight years ago, she could not even stand – and might never have learned to walk without the help of a group of kind-hearted people in Shanghai. Li Yaofen, from Yunnan…",
-      "headline_only": false
-    },
-    {
       "title": "Serbia seeks international help to investigate factory explosion",
       "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -848,66 +1676,6 @@
       "lang": "EN",
       "published": "2026-12-20T02:00:53+00:00",
       "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "headline_only": false
-    },
-    {
-      "title": "Saved at birth, denied a family? Japan’s infant-care subsidies draw fire",
-      "link": "https://www.scmp.com/week-asia/people/article/3378578/saved-birth-denied-family-japans-infant-care-subsidies-draw-fire",
-      "source": "South China Morning Post",
-      "source_id": "scmp",
-      "category": "economics",
-      "region": "Hong Kong/Asia",
-      "lang": "EN",
-      "published": "2026-12-20T02:00:10+00:00",
-      "summary": "Child welfare campaigners are challenging Japan’s long-held practice of placing unwanted infants in institutions rather than with foster or adoptive families, after a city in Osaka prefecture announced in July plans to build a new care facility for children under three. The…",
-      "headline_only": false
-    },
-    {
-      "title": "IRGC says four tankers on fire in Hormuz after explosions",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions",
-      "source": "Middle East Eye",
-      "source_id": "middleeasteye",
-      "category": "osint",
-      "region": "MENA",
-      "lang": "EN",
-      "published": "2026-12-20T01:58:04+00:00",
-      "summary": "IRGC says four tankers on fire in Hormuz after explosions Iran's IRGC navy said four tankers had caught fire after explosions while carrying out oil transfers with other ships in the Strait of Hormuz on Saturday, Iranian state media reported. On Saturday, IRGC warned that…",
-      "headline_only": false
-    },
-    {
-      "title": "En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot",
-      "link": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
-      "source": "Le Monde",
-      "source_id": "lemonde-une",
-      "category": "economics",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-20T01:46:06+00:00",
-      "summary": "Pour le deuxième samedi consécutif, des milliers de manifestants de droite et d’extrême droite ont contesté, à Tel-Aviv, la légitimité d’un exécutif soutenu par des députés arabes, lors d’un rassemblement qui a donné lieu à de violents heurts.",
-      "headline_only": false
-    },
-    {
-      "title": "Woman, child among 10 Palestinians killed in Israeli attacks in Gaza",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/woman-child-among-10-palestinians-killed-israeli-attacks-gaza",
-      "source": "Middle East Eye",
-      "source_id": "middleeasteye",
-      "category": "osint",
-      "region": "MENA",
-      "lang": "EN",
-      "published": "2026-12-20T01:42:05+00:00",
-      "summary": "Woman, child among 10 Palestinians killed in Israeli attacks in Gaza Israeli forces killed a Palestinian person in Khan Younis in the central Gaza Strip on Saturday evening, Wafa reported, bringing the number of Palestinians killed in Gaza since Saturday morning to 10. Wafa…",
-      "headline_only": false
-    },
-    {
-      "title": "13 year old Iranian girl invades pitch to hug favourite player",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
-      "source": "Al Jazeera",
-      "source_id": "aljazeera-all",
-      "category": "politics",
-      "region": "Global/MENA",
-      "lang": "EN",
-      "published": "2026-12-20T01:41:09+00:00",
-      "summary": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
       "headline_only": false
     },
     {
@@ -923,27 +1691,15 @@
       "headline_only": true
     },
     {
-      "title": "'Devastation in Gaza can't be allowed to occur again': Hakeem Jeffries opposes Israel weapons sale",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/devastation-gaza-cant-be-allowed-occur-again-hakeem-jeffries-opposes",
-      "source": "Middle East Eye",
-      "source_id": "middleeasteye",
-      "category": "osint",
-      "region": "MENA",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "source_id": "bbc-business",
+      "category": "finance",
+      "region": "UK/Global",
       "lang": "EN",
-      "published": "2026-12-20T01:16:26+00:00",
-      "summary": "'Devastation in Gaza can't be allowed to occur again': Hakeem Jeffries opposes Israel weapons sale Pro-Israel incoming US House Speaker Hakeem Jeffries has joined the senior Democratic lawmakers opposed to the Trump administration’s sale of weapons to Israel and the UAE. \"The…",
-      "headline_only": false
-    },
-    {
-      "title": "Houthis threaten to strike Saudi Red Sea ports as coalition downs cruise missile",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-threaten-strike-saudi-red-sea-ports-coalition-downs-cruise",
-      "source": "Middle East Eye",
-      "source_id": "middleeasteye",
-      "category": "osint",
-      "region": "MENA",
-      "lang": "EN",
-      "published": "2026-12-20T00:57:06+00:00",
-      "summary": "Houthis threaten to strike Saudi Red Sea ports as coalition downs cruise missile Yemen's Houthis&nbsp;have threatened to strike Saudi Arabia's Red Sea ports after Saudi-led forces targeted Yemen's port of Ras Isa. The Saudi-led coalition said it took action against three…",
+      "published": "2026-12-20T00:40:33+00:00",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
       "headline_only": false
     },
     {
@@ -959,30 +1715,6 @@
       "headline_only": false
     },
     {
-      "title": "India's Kumar extends Asia record as Aspinall shines",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "source_id": "bbc-sport",
-      "category": "sports",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-20T00:22:01+00:00",
-      "summary": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.",
-      "headline_only": false
-    },
-    {
-      "title": "Police officers injured as Israel anti-government protests turn violent",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "source_id": "bbc-world",
-      "category": "politics",
-      "region": "UK/Global",
-      "lang": "EN",
-      "published": "2026-12-20T00:05:23+00:00",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "headline_only": false
-    },
-    {
       "title": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
       "link": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
       "source": "RFI",
@@ -992,42 +1724,6 @@
       "lang": "FR",
       "published": "2026-12-20T00:03:42+00:00",
       "summary": "Pour le deuxième samedi consécutif, les partisans de Benyamin Netanyahu ont manifesté à Tel-Aviv contre le nouveau gouvernement de Gadi Eisenkot. Dans un message vidéo, l'ancien Premier ministre a promis de continuer à se « battre » contre un gouvernement dont il conteste la…",
-      "headline_only": false
-    },
-    {
-      "title": "États-Unis: Caroline Wren, figure MAGA liée aux manifestations qui ont précédé l'attaque du Capitole, rejoint la Maison Blanche",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-caroline-wren-figure-maga-li%C3%A9e-aux-manifestations-qui-ont-pr%C3%A9c%C3%A9d%C3%A9-l-attaque-du-capitole-rejoint-la-maison-blanche",
-      "source": "RFI",
-      "source_id": "rfi-fr",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-20T00:00:05+00:00",
-      "summary": "Le nouveau chef de cabinet de la Maison Blanche, Stephen Miller, a recruté Caroline Wren, figure du mouvement MAGA et l'une des organisatrices du rassemblement qui avait précédé l'attaque du Capitole, le 6 janvier 2021. Sa mission : remobiliser la base électorale de Donald…",
-      "headline_only": false
-    },
-    {
-      "title": "Littler: I need to get winning feeling back",
-      "link": "https://www.skysports.com/darts/news/12040/13624852/luke-littler-admits-i-need-to-get-winning-feeling-back-at-world-darts-championship-ahead-of-second-round-match-against-adam-sevada",
-      "source": "Sky Sports",
-      "source_id": "sky-sports",
-      "category": "sports",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-19T23:50:00+00:00",
-      "summary": "Luke Littler has admitted he needs to \"get the winning feeling back\" to defend his World Darts Championship title after a difficult three months.",
-      "headline_only": false
-    },
-    {
-      "title": "Aspinall: I want to win the World Championship for my grandad",
-      "link": "https://www.skysports.com/darts/live-blog/12040/13623768/world-darts-championship-dave-chisnall-danny-noppert-and-nathan-aspinall-all-in-first-round-action-at-alexandra-palace",
-      "source": "Sky Sports",
-      "source_id": "sky-sports",
-      "category": "sports",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-19T23:45:00+00:00",
-      "summary": "",
       "headline_only": false
     },
     {
@@ -1043,7 +1739,7 @@
       "headline_only": false
     },
     {
-      "title": "Mobilisations du 19 décembre : partout en France, des manifestations empêchées et éclatées en cortèges spontanés",
+      "title": "Mobilisations du 19 décembre : en France, un samedi de manifestations empêchées et éclatées en cortèges spontanés et volatils",
       "link": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html",
       "source": "Le Monde",
       "source_id": "lemonde-une",
@@ -1051,7 +1747,7 @@
       "region": "France",
       "lang": "FR",
       "published": "2026-12-19T23:25:51+00:00",
-      "summary": "Alors que les autorités avaient alerté sur le risque d’un nouveau 17 octobre, la journée s’est déroulée dans l’ensemble sans incident majeur, samedi, à Paris, Lyon ou Marseille. Dans la capitale, l’injonction à une manifestation statique cour de Vincennes a découragé une partie…",
+      "summary": "Les autorités avaient alerté sur le risque d’un nouveau 17 octobre et déployé un dispositif de sécurité très important. La journée s’est déroulée dans l’ensemble sans incident majeur, samedi, à Paris, Lyon ou Marseille. Dans la capitale, la manifestation statique cour de…",
       "headline_only": false
     },
     {
@@ -1091,18 +1787,6 @@
       "headline_only": false
     },
     {
-      "title": "Impressive Aspinall overcomes early scare as Kumar also wins",
-      "link": "https://www.skysports.com/darts/news/12040/13625735/world-darts-championship-nathan-aspinall-beats-jimmy-van-schie-as-nitin-kumar-and-danny-noppert-also-win",
-      "source": "Sky Sports",
-      "source_id": "sky-sports",
-      "category": "sports",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-19T22:45:00+00:00",
-      "summary": "Nathan Aspinall overcame an early scare to produce the second highest average of the World Darts Championship so far to beat Jimmy van Schie 3-1 in the first round.",
-      "headline_only": false
-    },
-    {
       "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
       "link": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
@@ -1112,42 +1796,6 @@
       "lang": "EN",
       "published": "2026-12-19T22:30:48+00:00",
       "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
-      "headline_only": false
-    },
-    {
-      "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkY1SWEyXzRLN2k4TXZjQ2k5R2laTVZ1SDR4cWFIdlZSV3N1a1lhelRxWXNURGszSDVCcjdYalpxSnRyYXhoN3NsWjgyUTJEZFlNRE9HSFplejNmRXUyaEp5a3VNWGtfdGN3Q3FkTGRyMDlfSzNmT1lhSUtGbXNkY1NzMXhUMjJuSUF0RmxIVG5wUGhpYTgtcFZiTkppWjVhMERELWdtQnpmSTg3SFBXOGV4d2JDYlBheW9BMA?oc=5",
-      "source": "Reuters (via Google News – no native RSS)",
-      "source_id": "reuters-via-gnews",
-      "category": "politics",
-      "region": "Global",
-      "lang": "EN",
-      "published": "2026-12-19T22:28:59+00:00",
-      "summary": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files &nbsp;&nbsp; Reuters",
-      "headline_only": true
-    },
-    {
-      "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
-      "source": "Reuters (via Google News – no native RSS)",
-      "source_id": "reuters-via-gnews",
-      "category": "politics",
-      "region": "Global",
-      "lang": "EN",
-      "published": "2026-12-19T22:28:08+00:00",
-      "summary": "Yemen's Houthis threaten Saudi ports after Ras Isa operation &nbsp;&nbsp; Reuters",
-      "headline_only": true
-    },
-    {
-      "title": "Ukraine: soupçonnée de braconnage, une influenceuse chasse française visée par une enquête après la mort d'un cerf",
-      "link": "https://www.rfi.fr/fr/europe/20261219-ukraine-soup%C3%A7onn%C3%A9e-de-braconnage-une-influenceuse-chasse-fran%C3%A7aise-vis%C3%A9e-par-une-enqu%C3%AAte",
-      "source": "RFI",
-      "source_id": "rfi-fr",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T22:26:45+00:00",
-      "summary": "L'influenceuse française Johanna Clermont a publié des photos d'un cerf abattu dans l'ouest de l'Ukraine le 13 décembre 2026, alors que la loi martiale interdit la chasse dans le pays. Une ONG de défense des animaux a porté plainte et les autorités ukrainiennes ont ouvert une…",
       "headline_only": false
     },
     {
@@ -1161,30 +1809,6 @@
       "published": "2026-12-19T22:08:57+00:00",
       "summary": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
       "headline_only": true
-    },
-    {
-      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "source_id": "bbc-sport",
-      "category": "sports",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-19T21:58:13+00:00",
-      "summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
-      "headline_only": false
-    },
-    {
-      "title": "Haïti: des employés de Médecins sans frontières bloqués dans la commune de Carrefour, théâtre de violents affrontements",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-ha%C3%AFti-des-employ%C3%A9s-de-m%C3%A9decins-sans-fronti%C3%A8res-bloqu%C3%A9s-dans-la-commune-de-carrefour-th%C3%A9%C3%A2tre-de-violents-affrontements",
-      "source": "RFI",
-      "source_id": "rfi-fr",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T21:34:34+00:00",
-      "summary": "Après plus de deux semaines d'affrontements dans la commune de Carrefour, en Haïti, le chef des Affaires humanitaires de l'ONU a appelé vendredi 18 décembre 2026 à l'ouverture d'un « accès humanitaire sûr, rapide et sans entrave » pour porter assistance aux habitants de cette…",
-      "headline_only": false
     },
     {
       "title": "Chile suspends Anglo American copper mine after pollution spill",
@@ -1208,30 +1832,6 @@
       "lang": "EN",
       "published": "2026-12-19T21:17:44+00:00",
       "summary": "In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at risk of famine. And forced to flee…",
-      "headline_only": false
-    },
-    {
-      "title": "Trump says he wants group probing alleged China interference to work longer - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnRXX3FaV3RQN0R2VE5IOEtRSzFPQUpnenI4NWI1S253XzE1R3lMVWRxbTB6LU03NEkxYklBREJZRWtoY0xGUUoyMVJCXzJGdV9DRlIyMVR2SnF6NTZyd0pkazV3Mk9sY1NNbGtlaVI4M2tVM1J0RWlVQkxzdEJjYks5cHREMXl5c19GVzh5TWI0M3JMenhvaG8wYnZwM0hROHVUQkI3aC0xV3NPSEdDUXlYX1c?oc=5",
-      "source": "Reuters (via Google News – no native RSS)",
-      "source_id": "reuters-via-gnews",
-      "category": "politics",
-      "region": "Global",
-      "lang": "EN",
-      "published": "2026-12-19T21:13:06+00:00",
-      "summary": "Trump says he wants group probing alleged China interference to work longer &nbsp;&nbsp; Reuters",
-      "headline_only": true
-    },
-    {
-      "title": "«Heavy Metal», hard décoratif",
-      "link": "https://www.liberation.fr/culture/musique/heavy-metal-hard-decoratif-20261219_AA4IDEQE3NDM3CDBN6GY53XMRY/",
-      "source": "Libération",
-      "source_id": "liberation",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T21:12:00+00:00",
-      "summary": "Sébastien Hayez recueille dans un beau livre les graphismes et typos des grands groupes de heavy metal.",
       "headline_only": false
     },
     {
@@ -1259,18 +1859,6 @@
       "headline_only": false
     },
     {
-      "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5",
-      "source": "Reuters (via Google News – no native RSS)",
-      "source_id": "reuters-via-gnews",
-      "category": "politics",
-      "region": "Global",
-      "lang": "EN",
-      "published": "2026-12-19T20:21:06+00:00",
-      "summary": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports &nbsp;&nbsp; Reuters",
-      "headline_only": true
-    },
-    {
       "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
       "link": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
       "source": "France 24",
@@ -1292,18 +1880,6 @@
       "lang": "EN",
       "published": "2026-12-19T20:17:15+00:00",
       "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
-      "headline_only": false
-    },
-    {
-      "title": "Coventry earn late point to extend Bournemouth's winless run",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "source_id": "bbc-sport",
-      "category": "sports",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-19T20:00:40+00:00",
-      "summary": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
       "headline_only": false
     },
     {
@@ -1340,66 +1916,6 @@
       "lang": "EN",
       "published": "2026-12-19T20:00:18+00:00",
       "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
-      "headline_only": false
-    },
-    {
-      "title": "Mexican waterways choked with waste from booming tequila industry - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnpGRWJWVlVmejBiRTdYd0I5cFRZcU9jZ2J1WktoeWtJTHA5ajMtRE5PekplUUpON2syTGVnMUtiRkJWQU5xcUNtZklqNmtVQS1QQlJFS2ZVQnJQdXV1OUFpWnRTaXViaktkRHNMTWg1bDd1TFJicUhRT2dYX2NQMEtIWUxrYWdZd2xicjFGc2lCemY2cGtpQ0lQZmk1R0ItemxSWjRUUUcwSkJrU005WGFySlB3UFRM?oc=5",
-      "source": "Reuters (via Google News – no native RSS)",
-      "source_id": "reuters-via-gnews",
-      "category": "politics",
-      "region": "Global",
-      "lang": "EN",
-      "published": "2026-12-19T19:42:26+00:00",
-      "summary": "Mexican waterways choked with waste from booming tequila industry &nbsp;&nbsp; Reuters",
-      "headline_only": true
-    },
-    {
-      "title": "Gakpo double sees Liverpool jump to third in PL table",
-      "link": "https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
-      "source": "Sky Sports",
-      "source_id": "sky-sports",
-      "category": "sports",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-19T19:39:00+00:00",
-      "summary": "FREE TO WATCH: Highlights from the Premier League match between Liverpool and Tottenham Hotspur.",
-      "headline_only": false
-    },
-    {
-      "title": "RDC: le FMI débloque 755 millions de dollars pour soutenir l'économie et la lutte contre Ebola",
-      "link": "https://www.rfi.fr/fr/afrique/20261219-rdc-le-fmi-d%C3%A9bloque-755-millions-de-dollars-pour-soutenir-l-%C3%A9conomie-et-la-lutte-contre-ebola",
-      "source": "RFI",
-      "source_id": "rfi-fr",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T19:34:05+00:00",
-      "summary": "Le Fonds monétaire international desserre les cordons de la bourse pour la République démocratique du Congo. Son conseil d’administration a validé vendredi 18 décembre 2026 près de 755 millions de dollars de nouveaux décaissements, après l’examen de deux programmes économiques.…",
-      "headline_only": false
-    },
-    {
-      "title": "Mobilisation du 19 décembre : 73 000 manifestants face à 70 000 policiers et gendarmes ce samedi, selon le ministère de l’Intérieur",
-      "link": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/",
-      "source": "Libération",
-      "source_id": "liberation",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T19:30:19+00:00",
-      "summary": "Redoutant un 17 octobre bis, les autorités ont interdit les manifestations dans les centres-villes. A Paris, Bordeaux ou Marseille, des cortèges sauvages ont tenté d’y pénétrer, provoquant des affrontements avec les forces de l’ordre.",
-      "headline_only": false
-    },
-    {
-      "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
-      "link": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
-      "source": "Sky Sports",
-      "source_id": "sky-sports",
-      "category": "sports",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-19T19:25:00+00:00",
-      "summary": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
       "headline_only": false
     },
     {
@@ -1487,30 +2003,6 @@
       "headline_only": false
     },
     {
-      "title": "«Il faut lutter contre la peur qu’on voudrait nous imposer» : sous haute surveillance policière, un samedi 19 décembre marqué par une mobilisation en baisse",
-      "link": "https://www.liberation.fr/societe/il-fallait-etre-la-pour-lutter-contre-la-peur-quon-voudrait-nous-imposer-sous-haute-surveillance-policiere-ce-samedi-19-decembre-marque-par-une-mobilisation-en-baisse-20261219_PRY6CU73T5D5DPCIXZHJZSI6AQ/",
-      "source": "Libération",
-      "source_id": "liberation",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T18:11:00+00:00",
-      "summary": "De Marseille à Paris en passant par Nice, «Libération» a sillonné les cortèges, autorisés ou non, venus protester contre la vie chère. Déployées massivement, les forces de l’ordre ont inlassablement poursuivi les manifs sauvages.",
-      "headline_only": false
-    },
-    {
-      "title": "Brook defended after ugly dismissal in first Test",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "source_id": "bbc-sport",
-      "category": "sports",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-19T18:09:04+00:00",
-      "summary": "Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.",
-      "headline_only": false
-    },
-    {
       "title": "Rencontre avec Nadja, créatrice du mythique livre « Chien bleu » : « Est-ce qu’on n’en a pas assez, de l’affrontement permanent ? »",
       "link": "https://www.lemonde.fr/livres/article/2026/12/19/rencontre-avec-nadja-creatrice-du-mythique-album-chien-bleu-est-ce-qu-on-n-en-a-pas-assez-de-l-affrontement-permanent_6823442_3260.html",
       "source": "Le Monde",
@@ -1520,42 +2012,6 @@
       "lang": "FR",
       "published": "2026-12-19T18:00:07+00:00",
       "summary": "Mue par un besoin de douceur, l’autrice imagine une suite à l’album jeunesse paru en 1989, dans laquelle son célèbre labrador fait la paix avec l’Esprit des bois.",
-      "headline_only": false
-    },
-    {
-      "title": "'England's greatest batter and bloke' - Anderson backs Root to pass Tendulkar",
-      "link": "https://www.skysports.com/cricket/news/12040/13625864/england-captain-joe-root-will-pass-sachin-tendulkar-as-leading-all-time-test-run-scorer-says-sir-james-anderson",
-      "source": "Sky Sports",
-      "source_id": "sky-sports",
-      "category": "sports",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-19T18:00:00+00:00",
-      "summary": "James Anderson has backed his former team-mate Joe Root to pass Sachin Tendulkar as the leading Test run-scorer of all time after the England captain reached another milestone with a superb century against South Africa.",
-      "headline_only": false
-    },
-    {
-      "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
-      "link": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
-      "source": "The Guardian – Business",
-      "source_id": "guardian-business",
-      "category": "finance",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-19T17:46:33+00:00",
-      "summary": "Residents of Nevis say plans for a ‘Monaco-Dubai’, with its own criminal procedure and security, would create a ‘state within a state’ Palatial villas cascade down the mountainside to meet the ocean, each with its own pool and floor-to-ceiling windows overlooking the sea. This…",
-      "headline_only": false
-    },
-    {
-      "title": "États-Unis: l'administration Trump ouvre la voie à l'expulsion de milliers de réfugiés somaliens",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-l-administration-trump-ouvre-la-voie-%C3%A0-l-expulsion-de-milliers-de-r%C3%A9fugi%C3%A9s-somaliens",
-      "source": "RFI",
-      "source_id": "rfi-fr",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T17:42:07+00:00",
-      "summary": "Le département d'État américain a ordonné vendredi 18 décembre le début d'opérations d'expulsion visant environ 4 500 réfugiés somaliens qui n'ont pas obtenu le statut de résident permanent. C'est une nouvelle mesure de l'administration Trump contre une communauté que le…",
       "headline_only": false
     },
     {
@@ -1583,30 +2039,6 @@
       "headline_only": false
     },
     {
-      "title": "François Walthéry, auteur de bande dessinée et père de « Natacha », est mort",
-      "link": "https://www.lemonde.fr/disparitions/article/2026/12/19/francois-walthery-auteur-de-bande-dessinee-et-pere-de-natacha-est-mort_6823441_3382.html",
-      "source": "Le Monde",
-      "source_id": "lemonde-une",
-      "category": "economics",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T17:31:50+00:00",
-      "summary": "Surtout connu pour son personnage d’hôtesse de l’air, qui a été repris par de nombreux scénaristes, le dessinateur s’est éteint le samedi 19 décembre, à Liège, à l’âge de 80 ans.",
-      "headline_only": false
-    },
-    {
-      "title": "Trois navires attaqués par des drones russes en mer Noire, Bucarest réplique, les alliés européens se consultent",
-      "link": "https://www.liberation.fr/international/europe/trois-navires-attaques-par-des-drones-russes-en-mer-noire-bucarest-replique-les-allies-europeens-se-consultent-20261219_X4WOGZCKF5B5JEIPCTVMNDQSSM/",
-      "source": "Libération",
-      "source_id": "liberation",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T17:29:17+00:00",
-      "summary": "Trois navires marchands ont été frappés vendredi 18 décembre par des drones en mer Noire, près des côtes roumaines. Samedi, la Roumanie a abattu un drone dans son espace aérien, dénonçant une nouvelle escalade russe.",
-      "headline_only": false
-    },
-    {
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -1616,18 +2048,6 @@
       "lang": "EN",
       "published": "2026-12-19T17:22:40+00:00",
       "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "headline_only": false
-    },
-    {
-      "title": "Fréquentations en hausse, Canal + taxé : bilan d’une année cinéma aux airs de danse sur un volcan",
-      "link": "https://www.liberation.fr/culture/cinema/frequentations-en-hausse-canal-taxe-bilan-dune-annee-cinema-aux-airs-de-danse-sur-un-volcan-20261219_VLG5RPRK2ZFZBKGIP4MRYLNDFY/",
-      "source": "Libération",
-      "source_id": "liberation",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T17:21:00+00:00",
-      "summary": "2026 se referme dans l’euphorie des fréquentations en hausse pour les salles, mais sous pression de nouvelles funestes pour le financement de la création, en attendant l’issue présidentielle de 2027.",
       "headline_only": false
     },
     {
@@ -1643,66 +2063,6 @@
       "headline_only": false
     },
     {
-      "title": "Falkirk comeback earns draw at St Mirren",
-      "link": "https://www.skysports.com/football/st-mirren-vs-falkirk/report/558446",
-      "source": "Sky Sports",
-      "source_id": "sky-sports",
-      "category": "sports",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-19T17:00:00+00:00",
-      "summary": "Falkirk substitutes Ross MacIver and Ethan Laidlaw struck to secure manager John McGlynn a thrilling comeback 2-2 draw at St Mirren on his 65th birthday.",
-      "headline_only": false
-    },
-    {
-      "title": "Diabate's stoppage-time goal earns St Johnstone draw at Hibs",
-      "link": "https://www.skysports.com/football/hibernian-vs-st-johnstone/report/558443",
-      "source": "Sky Sports",
-      "source_id": "sky-sports",
-      "category": "sports",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-19T17:00:00+00:00",
-      "summary": "Cheick Diabate earned St Johnstone a point in stoppage time as the visitors produced a stunning fightback to leave Hibernian shell-shocked.",
-      "headline_only": false
-    },
-    {
-      "title": "Doctors, police urge ban on New Year's Eve fireworks in Germany",
-      "link": "https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-xml-mrss",
-      "source": "Deutsche Welle",
-      "source_id": "dw-all",
-      "category": "politics",
-      "region": "Germany/Global",
-      "lang": "EN",
-      "published": "2026-12-19T16:54:00+00:00",
-      "summary": "A Swiss referendum in favor of banning firecrackers is driving calls for a ban on private fireworks displays in Germany. But some Germans, along with the pyrotechnics industry association, remain firmly opposed.",
-      "headline_only": false
-    },
-    {
-      "title": "Sudan war still world's largest humanitarian crisis",
-      "link": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-xml-mrss",
-      "source": "Deutsche Welle",
-      "source_id": "dw-all",
-      "category": "politics",
-      "region": "Germany/Global",
-      "lang": "EN",
-      "published": "2026-12-19T16:49:00+00:00",
-      "summary": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.",
-      "headline_only": false
-    },
-    {
-      "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
-      "link": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-xml-mrss",
-      "source": "Deutsche Welle",
-      "source_id": "dw-all",
-      "category": "politics",
-      "region": "Germany/Global",
-      "lang": "EN",
-      "published": "2026-12-19T16:48:00+00:00",
-      "summary": "Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a drone in Romanian airspace amid rising tensions.",
-      "headline_only": false
-    },
-    {
       "title": "“Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over",
       "link": "https://theintercept.com/2026/12/19/death-penalty-richard-glossip-final-sentence/",
       "source": "The Intercept",
@@ -1712,30 +2072,6 @@
       "lang": "EN",
       "published": "2026-12-19T16:47:22+00:00",
       "summary": "After an emotional hearing where he was given time served, Glossip described his plea deal as “an act of survival.” The post “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over appeared first on The Intercept .",
-      "headline_only": false
-    },
-    {
-      "title": "US retailers pull sex-talking AI toys before Christmas",
-      "link": "https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736?maca=en-rss-en-all-1573-xml-mrss",
-      "source": "Deutsche Welle",
-      "source_id": "dw-all",
-      "category": "politics",
-      "region": "Germany/Global",
-      "lang": "EN",
-      "published": "2026-12-19T16:43:00+00:00",
-      "summary": "Amazon, Macy's and Walmart have pulled toys from the shelves this holiday season over safety concerns. The AI-chatbot-equipped toys are said to have engaged in sexually explicit talk and given kids harmful advice.",
-      "headline_only": false
-    },
-    {
-      "title": "«15 ans tape dedans», «Le violeur de Bagdad» : des noms de voies d’escalade créent une vive polémique dans la Drôme",
-      "link": "https://www.liberation.fr/sports/15-ans-tape-dedans-le-violeur-de-bagdad-des-noms-de-voies-descalade-creent-une-vive-polemique-dans-la-drome-20261219_IIK3NJH7JRFRJJXY4K6L5WM3NM/",
-      "source": "Libération",
-      "source_id": "liberation",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T16:43:00+00:00",
-      "summary": "Depuis plusieurs mois, la préfecture du département tente de faire modifier plusieurs appellations misogynes, sexistes ou racistes dans les guides topographiques destinées aux grimpeurs. Un club local refuse toujours, estimant que certaines interprétations sont infondées.",
       "headline_only": false
     },
     {
@@ -1775,42 +2111,6 @@
       "headline_only": false
     },
     {
-      "title": "Team Duval take one shot lead at PNC Championship, as Koepka, Korda battle",
-      "link": "https://www.skysports.com/golf/news/12040/13625745/pnc-championship-david-duval-and-son-brady-take-overnight-lead-as-nelly-korda-and-brooks-koepka-battle-at-team-event",
-      "source": "Sky Sports",
-      "source_id": "sky-sports",
-      "category": "sports",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-19T16:19:00+00:00",
-      "summary": "David Duval, playing alongside his son Brady, set the pace on day one at the PNC Championship, as they took a one-shot lead at 14 under par.",
-      "headline_only": false
-    },
-    {
-      "title": "«Dix façons de préparer», les recettes spirituelles",
-      "link": "https://www.liberation.fr/culture/livres/dix-facons-de-preparer-les-recettes-spirituelles-20261219_IPLLVXDDXFGOTAIJKLZF7MI23M/",
-      "source": "Libération",
-      "source_id": "liberation",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T16:13:00+00:00",
-      "summary": "La collection de recettes centrées sur un ingrédient publiées par les éditions de l’Epure lie cuisine, humour et poésie.",
-      "headline_only": false
-    },
-    {
-      "title": "Bloquée au sommet, l’ONU se dirige vers la nomination d’une secrétaire générale par intérim pour remplacer António Guterres",
-      "link": "https://www.liberation.fr/international/bloquee-au-sommet-lonu-se-dirige-vers-la-nomination-dune-secretaire-generale-par-interim-pour-remplacer-antonio-guterres-20261219_R6EFIL5375EHXA6FOTUHKHLKQI/",
-      "source": "Libération",
-      "source_id": "liberation",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T16:06:20+00:00",
-      "summary": "Les membres du Conseil de sécurité doivent se prononcer lundi 21 décembre sur la nomination d’une diplomate originaire du Guyana, Catherine Pollard, pour tenter de sortir de l’impasse, à moins de deux semaines de la fin du mandat de Guterres.",
-      "headline_only": false
-    },
-    {
       "title": "D’où vient l’uranium dont a besoin la France pour faire tourner ses réacteurs nucléaires ? Les graphiques pour comprendre",
       "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/19/d-ou-vient-l-uranium-dont-a-besoin-la-france-pour-faire-tourner-ses-reacteurs-nucleaires-les-graphiques-pour-comprendre_6823430_4355770.html",
       "source": "Le Monde – Les Décodeurs",
@@ -1832,18 +2132,6 @@
       "lang": "EN",
       "published": "2026-12-19T15:59:59+00:00",
       "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-      "headline_only": false
-    },
-    {
-      "title": "Le Parlement européen tourne un peu plus la page Orbán et renoue avec la Hongrie",
-      "link": "https://www.liberation.fr/international/europe/le-parlement-europeen-tourne-un-peu-plus-la-page-orban-et-renoue-avec-la-hongrie-20261219_D6ULM4OH5BCKXPZZA6J6AQEBT4/",
-      "source": "Libération",
-      "source_id": "liberation",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T15:59:00+00:00",
-      "summary": "L’Union européenne avait déclenché l’article 7 de son traité fondateur à l’encontre de Budapest en 2018, en réponse au recul démocratique enregistré sous le régime de l’ancien Premier ministre nationaliste. En abandonnant le processus, elle démontre sa confiance envers Péter…",
       "headline_only": false
     },
     {
@@ -1967,18 +2255,6 @@
       "headline_only": false
     },
     {
-      "title": "Eprouvé par le changement climatique, le « système Neste », un réseau hydraulique crucial pour alimenter les départements aux pieds des Pyrénées, atteint ses limites",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/19/eprouve-par-le-changement-climatique-le-systeme-neste-un-reseau-hydraulique-crucial-pour-alimenter-les-departements-aux-pieds-des-pyrenees-atteint-ses-limites_6823427_3244.html",
-      "source": "Le Monde",
-      "source_id": "lemonde-une",
-      "category": "economics",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T14:00:08+00:00",
-      "summary": "Mis en place sous Napoléon III, le détournement d’une partie des eaux de la rivière Neste vers la Gascogne a permis le développement de l’irrigation agricole dans six départements, dont le Gers. Mais, face au manque de neige dans les Pyrénées, il ne suffit plus.",
-      "headline_only": false
-    },
-    {
       "title": "L’homme d’affaires Hervé Taïeb condamné pour viol: une vie de château sur fond de domination sexuelle",
       "link": "https://www.mediapart.fr/journal/france/191226/l-homme-d-affaires-herve-taieb-condamne-pour-viol-une-vie-de-chateau-sur-fond-de-domination-sexuelle",
       "source": "Mediapart",
@@ -2051,42 +2327,6 @@
       "headline_only": false
     },
     {
-      "title": "Après l’attentat de Trappes, le défi «urgentissime» de la formation des enfants contre le racisme",
-      "link": "https://www.mediapart.fr/journal/france/191226/apres-l-attentat-de-trappes-le-defi-urgentissime-de-la-formation-des-enfants-contre-le-racisme",
-      "source": "Mediapart",
-      "source_id": "mediapart",
-      "category": "osint",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T11:41:14+00:00",
-      "summary": "Sensibiliser le plus d’enfants possible à la lutte contre les discriminations, c’est la mission que s’est fixée le militant Ali Guessoum, avec des ateliers menés dans les écoles et les centres de loisirs. Une approche ludique percutée par l’attentat raciste de Trappes et de La…",
-      "headline_only": false
-    },
-    {
-      "title": "China pulls first screenings of ‘Dune: Part Three’",
-      "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
-      "source": "Financial Times (headlines only – paywalled)",
-      "source_id": "ft-headlines",
-      "category": "finance",
-      "region": "UK/Europe",
-      "lang": "EN",
-      "published": "2026-12-19T11:39:02+00:00",
-      "summary": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
-      "headline_only": true
-    },
-    {
-      "title": "Les aides à domicile du Loir-et-Cher font condamner leur employeur pour leurs temps de trajet non payés",
-      "link": "https://www.mediapart.fr/journal/economie-et-social/191226/les-aides-domicile-du-loir-et-cher-font-condamner-leur-employeur-pour-leurs-temps-de-trajet-no",
-      "source": "Mediapart",
-      "source_id": "mediapart",
-      "category": "osint",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T11:38:55+00:00",
-      "summary": "La cour d’appel d’Orléans a condamné la fédération départementale de l’ADMR, premier réseau associatif d’aide à domicile, et quatre de ses associations pour travail dissimulé. En sous-estimant les déplacements, elles privaient les salariées d’une partie de leur salaire.",
-      "headline_only": false
-    },
-    {
       "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
       "link": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
       "source": "The Guardian – World",
@@ -2108,30 +2348,6 @@
       "lang": "EN",
       "published": "2026-12-19T11:00:00+00:00",
       "summary": "Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept .",
-      "headline_only": false
-    },
-    {
-      "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
-      "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
-      "source": "Financial Times (headlines only – paywalled)",
-      "source_id": "ft-headlines",
-      "category": "finance",
-      "region": "UK/Europe",
-      "lang": "EN",
-      "published": "2026-12-19T11:00:00+00:00",
-      "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
-      "headline_only": true
-    },
-    {
-      "title": "«J’espère que ce n’est pas la fin du mouvement.» Notre récit de la mobilisation du 19 décembre",
-      "link": "https://www.mediapart.fr/journal/france/191226/j-espere-que-ce-n-est-pas-la-fin-du-mouvement-notre-recit-de-la-mobilisation-du-19-decembre",
-      "source": "Mediapart",
-      "source_id": "mediapart",
-      "category": "osint",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T10:42:02+00:00",
-      "summary": "Gilets jaunes, lycéens, étudiants et une partie des syndicats avaient donné rendez-vous dans la rue, mais les interdictions de manifester et les verbalisations ont plu sur le mouvement. Selon le ministère de l’intérieur, 73 000 personnes se sont mobilisées, et l’Union étudiante…",
       "headline_only": false
     },
     {
@@ -2159,78 +2375,6 @@
       "headline_only": false
     },
     {
-      "title": "Mobilisation du 19 décembre en France: une journée de manifestations moins suivie face à un important dispositif policier",
-      "link": "https://www.rfi.fr/fr/france/20261219-ri",
-      "source": "RFI",
-      "source_id": "rfi-fr",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T09:46:04+00:00",
-      "summary": "Une nouvelle journée de mobilisation contre la vie chère, classée à « haut risque » par les autorités et surnommée le « Noël du peuple », s'est tenue samedi 19 décembre 2026, premier jour des vacances scolaires, à Paris et dans plusieurs grandes villes de France. Sous un…",
-      "headline_only": false
-    },
-    {
-      "title": "«Nous ne sommes jamais un agent isolé comme le suppose la logique de marché»",
-      "link": "https://www.mediapart.fr/journal/economie-et-social/191226/nous-ne-sommes-jamais-un-agent-isole-comme-le-suppose-la-logique-de-marche",
-      "source": "Mediapart",
-      "source_id": "mediapart",
-      "category": "osint",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T09:17:54+00:00",
-      "summary": "Dans «La République des biens communs», le philosophe Pierre Crétois appelle à renoncer à la centralité du concept de marché, mais aussi à la notion même de bien commun. Il ouvre la voie à un nouveau régime politique qui dépasse la société marchande.",
-      "headline_only": false
-    },
-    {
-      "title": "Luigi Mangione condamné à 35 ans de prison pour le meurtre d’un dirigeant d’assurance santé",
-      "link": "https://www.mediapart.fr/journal/international/191226/luigi-mangione-condamne-35-ans-de-prison-pour-le-meurtre-d-un-dirigeant-d-assurance-sante",
-      "source": "Mediapart",
-      "source_id": "mediapart",
-      "category": "osint",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T07:57:42+00:00",
-      "summary": "L’homme de 28 ans, accusé du meurtre du directeur général d’UnitedHealthcare le 4 décembre 2024, a été condamné vendredi à trente-cinq ans de prison par une juge fédérale de New York.",
-      "headline_only": false
-    },
-    {
-      "title": "Manifestation à Paris: la justice confirme le «rassemblement statique», les organisateurs le refusent",
-      "link": "https://www.mediapart.fr/journal/france/191226/manifestation-paris-la-justice-confirme-le-rassemblement-statique-les-organisateurs-le-refusent",
-      "source": "Mediapart",
-      "source_id": "mediapart",
-      "category": "osint",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T07:27:59+00:00",
-      "summary": "Le tribunal administratif de Paris a rejeté vendredi le recours déposé contre l’interdiction de la manifestation parisienne le 19 décembre. La CGT, l’Unef et l’Union étudiante dénoncent un\" \"«encagement de la revendication sociale».",
-      "headline_only": false
-    },
-    {
-      "title": "US says thousands of Somali refugees could be deported",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "source_id": "bbc-world",
-      "category": "politics",
-      "region": "UK/Global",
-      "lang": "EN",
-      "published": "2026-12-19T07:27:23+00:00",
-      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "headline_only": false
-    },
-    {
-      "title": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
-      "link": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
-      "source": "The Guardian – Business",
-      "source_id": "guardian-business",
-      "category": "finance",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-19T07:00:32+00:00",
-      "summary": "On the London to Manchester service once favoured by the prime minister, travellers welcome the prospect of cheaper tickets but question who will foot the bill From reversing privatisation to Brexit: what’s in Andy Burnham’s 10-year plan? It was once Andy Burnham’s very own…",
-      "headline_only": false
-    },
-    {
       "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
       "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
       "source": "The Guardian – World",
@@ -2240,18 +2384,6 @@
       "lang": "EN",
       "published": "2026-12-19T06:49:56+00:00",
       "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly…",
-      "headline_only": false
-    },
-    {
-      "title": "États-Unis: Luigi Mangione condamné à 35 ans de prison pour le meurtre du patron d'UnitedHealthcare",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison-pour-le-meurtre-du-patron-d-unitedhealthcare",
-      "source": "RFI",
-      "source_id": "rfi-fr",
-      "category": "society",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T06:29:03+00:00",
-      "summary": "L'Américain de 28 ans accusé d'avoir abattu en pleine rue le directeur de l'entreprise UnitedHealthcare en 2024 a été condamné vendredi 18 décembre à un peu plus de 35 ans de prison à New York. Les proches et amis de la victime sont venus exprimer leur chagrin et leur colère à…",
       "headline_only": false
     },
     {
@@ -2267,54 +2399,6 @@
       "headline_only": false
     },
     {
-      "title": "« Sois jeune et tais-toi ! » Pourquoi l’expression démocratique des jeunes est trop souvent disqualifiée dans le débat politique",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/19/sois-jeune-et-tais-toi-pourquoi-l-expression-democratique-des-jeunes-est-trop-souvent-disqualifiee-dans-le-debat-politique_6823382_3232.html",
-      "source": "Le Monde",
-      "source_id": "lemonde-une",
-      "category": "economics",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-19T05:30:02+00:00",
-      "summary": "La Convention internationale des droits de l’enfant inscrit comme un droit fondamental la participation des mineurs aux décisions qui les concernent, mais la France reste un pays où la hiérarchie des âges conduit à minimiser, voire à dévaloriser la parole des plus jeunes.",
-      "headline_only": false
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "source_id": "bbc-world",
-      "category": "politics",
-      "region": "UK/Global",
-      "lang": "EN",
-      "published": "2026-12-19T05:13:33+00:00",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "headline_only": false
-    },
-    {
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "source_id": "bbc-world",
-      "category": "politics",
-      "region": "UK/Global",
-      "lang": "EN",
-      "published": "2026-12-19T04:47:47+00:00",
-      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "headline_only": false
-    },
-    {
-      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-      "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-      "source": "CNBC",
-      "source_id": "cnbc-world",
-      "category": "finance",
-      "region": "US",
-      "lang": "EN",
-      "published": "2026-12-19T04:28:46+00:00",
-      "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-      "headline_only": false
-    },
-    {
       "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
       "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
       "source": "CNBC",
@@ -2327,15 +2411,15 @@
       "headline_only": false
     },
     {
-      "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
-      "link": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
-      "source": "The Guardian – Business",
-      "source_id": "guardian-business",
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "source": "CNBC",
+      "source_id": "cnbc-world",
       "category": "finance",
-      "region": "UK",
+      "region": "US",
       "lang": "EN",
-      "published": "2026-12-18T21:35:27+00:00",
-      "summary": "The cuts will hit curation, conservation and education, as well as exhibitions and publications The Solomon R Guggenheim Museum in New York is laying off 36 people, or 14% of its staff, just days after opening a $1bn outpost in Abu Dhabi. The job cuts come after prior rounds of…",
+      "published": "2026-12-18T21:27:34+00:00",
+      "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
       "headline_only": false
     },
     {
@@ -2384,18 +2468,6 @@
       "lang": "EN",
       "published": "2026-12-18T20:48:02+00:00",
       "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on…",
-      "headline_only": false
-    },
-    {
-      "title": "Pourquoi les joies du sexe restent-elles cachées sous les draps ?",
-      "link": "https://www.lemonde.fr/intimites/article/2026/12/18/pourquoi-les-joies-du-sexe-restent-elles-cachees-sous-les-draps_6822892_6190330.html",
-      "source": "Le Monde",
-      "source_id": "lemonde-une",
-      "category": "economics",
-      "region": "France",
-      "lang": "FR",
-      "published": "2026-12-18T20:30:07+00:00",
-      "summary": "« Nos émotions : la joie ». L’expérience du plaisir sexuel est soit tue, soit réduite à un privilège ou à une injonction. Maïa Mazaurette, chroniqueuse au « Monde », évoque ces sexualités joyeuses, aussi plurielles que personnelles.",
       "headline_only": false
     },
     {
@@ -2711,18 +2783,6 @@
       "headline_only": false
     },
     {
-      "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-      "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-      "source": "CNBC",
-      "source_id": "cnbc-world",
-      "category": "finance",
-      "region": "US",
-      "lang": "EN",
-      "published": "2026-12-18T15:15:23+00:00",
-      "summary": "",
-      "headline_only": false
-    },
-    {
       "title": "How Bangladesh’s Student Movement Won the Street But Lost the State",
       "link": "https://thediplomat.com/2026/12/how-bangladeshs-student-movement-won-the-street-but-lost-the-state/",
       "source": "The Diplomat",
@@ -2855,18 +2915,6 @@
       "headline_only": false
     },
     {
-      "title": "World Darts Championship schedule: Littler and Greaves headline Sunday",
-      "link": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
-      "source": "Sky Sports",
-      "source_id": "sky-sports",
-      "category": "sports",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-18T10:30:00+00:00",
-      "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace on Sky Sports Darts .",
-      "headline_only": false
-    },
-    {
       "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
       "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -2960,18 +3008,6 @@
       "lang": "EN",
       "published": "2026-12-18T05:00:00+00:00",
       "summary": "",
-      "headline_only": false
-    },
-    {
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "source_id": "bbc-business",
-      "category": "finance",
-      "region": "UK/Global",
-      "lang": "EN",
-      "published": "2026-12-18T02:13:28+00:00",
-      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
       "headline_only": false
     },
     {
@@ -3203,18 +3239,6 @@
       "headline_only": false
     },
     {
-      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-      "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "source_id": "bbc-business",
-      "category": "finance",
-      "region": "UK/Global",
-      "lang": "EN",
-      "published": "2026-12-17T17:26:57+00:00",
-      "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
-      "headline_only": false
-    },
-    {
       "title": "Amnesty International briefing to the UN Security Council on the situation in Gaza",
       "link": "https://www.amnesty.org/en/latest/news/2026/12/amnesty-international-briefing-to-the-un-security-council-on-the-situation-in-gaza/",
       "source": "Amnesty International",
@@ -3296,18 +3320,6 @@
       "lang": "EN",
       "published": "2026-12-17T11:30:00+00:00",
       "summary": "The post DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Showed At-Risk Betting Behavior. appeared first on ProPublica .",
-      "headline_only": false
-    },
-    {
-      "title": "Tell us: have you been stockpiling food and essentials?",
-      "link": "https://www.theguardian.com/society/2026/dec/17/stockpiling-food-and-essentials-global-advice",
-      "source": "The Guardian – Society",
-      "source_id": "guardian-society",
-      "category": "society",
-      "region": "UK",
-      "lang": "EN",
-      "published": "2026-12-17T11:10:26+00:00",
-      "summary": "What is the official advice on stockpiling in your country? What are you putting aside and what prompted the move? The growing threat from cyber-attacks, extreme weather and other emergencies has prompted governments around the world to advise people to stock up on food and…",
       "headline_only": false
     },
     {
@@ -3440,18 +3452,6 @@
       "lang": "EN",
       "published": "2026-12-17T00:01:00+00:00",
       "summary": "Members of the US military who moved into hotels and rented accommodation in Gulf countries during Operation Epic Fury put civilian lives at risk, and most likely violated international humanitarian law and the US Law of War Manual, Amnesty International said in a new briefing.…",
-      "headline_only": false
-    },
-    {
-      "title": "U.S. Military May Have Used Civilians as Human Shields During Iran War",
-      "link": "https://theintercept.com/2026/12/16/iran-us-military-civilian-human-shields/",
-      "source": "The Intercept",
-      "source_id": "intercept",
-      "category": "osint",
-      "region": "US",
-      "lang": "EN",
-      "published": "2026-12-17T00:01:00+00:00",
-      "summary": "A report details a “new doctrine” of hiding U.S. personnel in hotels and office buildings, exposing locals to grave danger. The post U.S. Military May Have Used Civilians as Human Shields During Iran War appeared first on The Intercept .",
       "headline_only": false
     },
     {
@@ -3611,18 +3611,6 @@
       "headline_only": false
     },
     {
-      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-      "link": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "source": "The Guardian – World",
-      "source_id": "guardian-world",
-      "category": "politics",
-      "region": "UK/Global",
-      "lang": "EN",
-      "published": "2026-12-15T05:00:12+00:00",
-      "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them…",
-      "headline_only": false
-    },
-    {
       "title": "CNews : combien de sanctions l’Arcom a-t-elle prononcées contre la chaîne ?",
       "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/14/cnews-combien-de-sanctions-l-arcom-a-t-elle-prononcees-contre-la-chaine_6821606_4355770.html",
       "source": "Le Monde – Les Décodeurs",
@@ -3740,6 +3728,18 @@
       "lang": "EN",
       "published": "2026-11-15T14:00:17+00:00",
       "summary": "Ali Stevens’ daughter was a baby when they discovered she has a syndrome which causes deafblindness. There’s no roadmap for change – but what gets her through is the same as for any parent Sign up for a weekly email featuring our best reads My daughter Poppy is five. She’s…",
+      "headline_only": false
+    },
+    {
+      "title": "Nottingham Forest vs Everton LIVE!",
+      "link": "https://www.skysports.com/football/nottingham-forest-vs-everton/live/559602",
+      "source": "Sky Sports",
+      "source_id": "sky-sports",
+      "category": "sports",
+      "region": "UK",
+      "lang": "EN",
+      "published": "2026-11-10T13:24:00+00:00",
+      "summary": "",
       "headline_only": false
     },
     {
